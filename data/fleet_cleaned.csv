@@ -1,0 +1,490 @@
+record_id,date,driver_name,vehicle_type,origin,destination,road_type,km_driven,fuel_used_litres,delivery_time_mins,packages_delivered,customer_rating,delivery_status,notes,fuel_per_km,on_time,efficiency_score
+1201,2024-02-12,Thulani Mkhize,Van,Johannesburg,Krugersdorp,Urban,37.7,3.2,122.0,20.0,4.0,Failed,Rerouted due to roadworks,0.08488063660477453,0,48.93
+1001,2024-02-17,Bongani Zulu,Bakkie,Johannesburg,Pretoria,Urban,58.9,6.0,95.0,1.0,4.0,Completed,None,0.10186757215619695,1,88.32
+1489,2024-03-10,Tshepiso Molefe,Minibus,Polokwane,Tzaneen,Rural,85.6,10.1,139.0,21.0,4.0,Completed,None,0.11799065420560748,1,87.74
+1366,2024-04-26,Nomsa Shabalala,Minibus,Johannesburg,Soweto,Urban,0.0,0.0,10.0,1.0,4.0,Completed,late due to traffic,,1,
+1330,2024-04-30,Siyanda Mthembu,Minibus,Johannesburg,Pretoria,Urban,54.7,6.5,172.0,23.0,1.0,Late,None,0.11882998171846434,0,23.71
+1082,2024-06-12,Sifiso Zwane,Bakkie,Port Elizabeth,East London,Highway,328.0,28.8,868.0,7.0,2.0,Late,None,0.0878048780487805,0,32.83
+1309,2024-02-05,Sifiso Zwane,Van,Johannesburg,Soweto,Urban,23.4,2.1,122.0,0.0,4.0,Cancelled,None,0.08974358974358976,0,48.76
+1364,2024-06-25,Tshepiso Molefe,Minibus,Durban,Richards Bay,Highway,156.4,15.8,362.0,1.0,3.0,Late,All good,0.1010230179028133,0,40.35
+1461,2024-08-01,Bongani Zulu,Minibus,Durban,Pietermaritzburg,Highway,79.6,8.5,215.0,13.0,3.0,Late,None,0.10678391959798995,0,40.14
+1451,2024-08-05,Zanele Buthelezi,Truck,Johannesburg,Pretoria,Urban,61.1,8.5,131.0,8.0,1.0,Late,All good,0.13911620294599017,0,22.97
+1136,2024-05-29,Kagiso Sithole,Truck,Port Elizabeth,East London,Highway,306.5,38.0,491.0,3.0,5.0,Completed,None,0.12398042414355628,1,95.52
+1378,2024-03-14,Bongani Zulu,Van,Johannesburg,Pretoria,Urban,54.4,5.1,122.0,0.0,4.0,Cancelled,None,0.09375,0,48.61
+1477,2024-05-19,Bongani Zulu,Bakkie,Durban,Richards Bay,Highway,178.4,19.4,513.0,25.0,2.0,Late,Traffic delay on N1,0.10874439461883408,0,32.07
+1094,2024-05-21,Bongani Zulu,Van,Cape Town,Stellenbosch,Highway,56.9,3.9,176.0,25.0,2.0,Late,Traffic delay on N1,0.06854130052724078,0,33.52
+1269,2024-02-06,Phindile Nkosi,Van,Cape Town,Stellenbosch,Highway,58.9,5.1,164.0,30.0,2.0,Late,None,0.0865874363327674,0,32.87
+1026,2024-06-25,Sifiso Zwane,Truck,Durban,Richards Bay,Highway,174.4,18.4,365.0,2.0,2.0,Late,None,0.1055045871559633,0,32.19
+1222,2024-01-27,Nhlanhla Ndlovu,Van,Johannesburg,Sandton,Urban,19.9,1.6,122.0,5.0,4.0,Completed,None,0.08040201005025127,1,89.09
+1119,2024-05-20,Thulani Mkhize,Minibus,Johannesburg,Sandton,Urban,18.6,1.6,122.0,0.0,4.0,Cancelled,Customer not available,0.08602150537634408,0,48.89
+1073,2024-06-18,Mpho Motsepe,Minibus,Johannesburg,Pretoria,Urban,57.0,5.6,135.0,8.0,1.0,Late,All good,0.09824561403508772,0,24.45
+1097,2024-04-21,Bongani Zulu,Van,Johannesburg,Pretoria,Urban,56.4,4.7,157.0,16.0,3.0,Late,None,0.08333333333333334,0,40.99
+1370,2024-04-06,Kagiso Sithole,Minibus,Johannesburg,Sandton,Urban,18.5,2.0,36.0,15.0,4.0,Completed,None,0.10810810810810811,1,88.09
+1062,2024-02-13,Phindile Nkosi,Bakkie,Durban,Pietermaritzburg,Highway,74.6,8.0,135.0,12.0,5.0,Completed,None,0.10723860589812333,1,96.12
+1198,2024-11-06,Nomsa Shabalala,Bakkie,Johannesburg,Sandton,Urban,20.1,1.8,122.0,0.0,4.0,Cancelled,Customer not available,0.08955223880597014,0,48.76
+1210,2024-03-18,Tshepiso Molefe,Truck,Durban,Pietermaritzburg,Highway,78.0,9.8,122.0,0.0,4.0,Cancelled,None,0.12564102564102564,0,47.46
+1456,2024-05-19,Lungelo Nkosi,Truck,Bloemfontein,Kimberley,Highway,183.6,23.8,319.0,24.0,4.0,Completed,late due to traffic,0.12962962962962965,1,87.32
+1044,2024-04-29,Thulani Mkhize,Truck,Durban,Richards Bay,Highway,175.0,20.0,290.0,4.0,4.0,Completed,GPS offline for part of route,0.11428571428571428,1,87.87
+1168,2024-03-19,Mandla Cele,Minibus,Bloemfontein,Kimberley,Highway,58.9,14.8,448.0,29.0,3.0,Late,GPS offline for part of route,0.2512733446519525,0,34.92
+1143,2024-12-01,Andile Khumalo,Truck,Johannesburg,Sandton,Urban,19.1,2.1,122.0,12.0,4.0,Failed,Traffic delay on N1,0.10994764397905758,0,48.03
+1051,2024-07-01,Sifiso Zwane,Bakkie,Cape Town,Paarl,Highway,64.4,7.6,122.0,0.0,4.0,Cancelled,None,0.11801242236024843,0,47.74
+1232,2024-04-13,Nomsa Shabalala,Van,Bloemfontein,Kimberley,Highway,170.9,13.1,472.0,21.0,2.0,Late,Vehicle breakdown - tyre,0.07665301345816267,0,33.23
+1435,2024-05-15,Phindile Nkosi,Bakkie,Cape Town,Paarl,Highway,62.1,6.2,122.0,0.0,4.0,Cancelled,None,0.0998389694041868,0,48.39
+1399,2024-05-20,Sanele Radebe,Minibus,Johannesburg,Sandton,Urban,20.7,1.9,72.0,19.0,2.0,Late,Vehicle breakdown - tyre,0.09178743961352658,0,32.68
+1497,2024-03-04,Bongani Zulu,Minibus,Durban,Pietermaritzburg,Highway,84.4,8.8,159.0,20.0,5.0,Completed,None,0.1042654028436019,1,96.23
+1458,2024-04-02,Zanele Buthelezi,Truck,Johannesburg,Sandton,Urban,19.2,2.3,122.0,0.0,4.0,Cancelled,None,0.11979166666666666,0,47.67
+1412,2024-02-26,Tshepiso Molefe,Truck,Durban,Pietermaritzburg,Highway,78.0,9.9,138.0,12.0,3.0,Completed,Traffic delay on N1,0.12692307692307692,1,79.41
+1025,2024-03-09,Phindile Nkosi,Truck,Johannesburg,Krugersdorp,Urban,42.3,6.0,85.0,26.0,5.0,Completed,None,0.14184397163120568,1,94.87
+1085,2024-06-13,Thulani Mkhize,Truck,Durban,Pietermaritzburg,Highway,84.9,11.3,141.0,19.0,4.0,Completed,None,0.1330977620730271,1,87.19
+1341,2024-05-29,Kagiso Sithole,Truck,Polokwane,Tzaneen,Rural,900.0,98.6,2328.0,14.0,1.0,Late,None,0.10955555555555554,0,24.04
+1436,2024-02-11,Thabo Mokoena,Bakkie,Bloemfontein,Kimberley,Highway,186.4,16.5,269.0,11.0,4.0,Completed,GPS offline for part of route,0.08851931330472103,1,88.8
+1154,2024-01-05,Thulani Mkhize,Truck,Johannesburg,Soweto,Urban,24.2,2.6,46.0,16.0,4.0,Completed,None,0.10743801652892562,1,88.12
+1132,2024-02-18,Tshepiso Molefe,Truck,Durban,Pietermaritzburg,Highway,82.8,9.4,229.0,10.0,2.0,Late,Customer not available,0.11352657004830918,0,31.9
+1470,2024-05-24,Lindiwe Dube,Truck,Cape Town,Paarl,Highway,64.5,8.3,122.0,0.0,4.0,Cancelled,None,0.12868217054263567,0,47.35
+1206,2024-03-13,Lungelo Nkosi,Van,Durban,Pietermaritzburg,Highway,82.9,7.8,147.0,23.0,4.0,Completed,GPS offline for part of route,0.09408926417370325,1,88.6
+1089,2024-04-18,Andile Khumalo,Van,Durban,Richards Bay,Highway,169.4,13.3,260.0,18.0,4.0,Completed,None,0.07851239669421488,1,89.16
+1360,2024-04-30,Mpho Motsepe,Van,Johannesburg,Sandton,Urban,18.6,1.6,72.0,1.0,2.0,Late,Rerouted due to roadworks,0.08602150537634408,0,32.89
+1125,2024-10-02,Sibusiso Hadebe,Van,Johannesburg,Sandton,Urban,20.6,1.9,122.0,21.0,4.0,Failed,All good,0.09223300970873785,0,48.67
+1235,2024-05-31,Lindiwe Dube,Truck,Cape Town,Paarl,Highway,63.3,8.8,122.0,28.0,5.0,Completed,Rerouted due to roadworks,0.13902053712480256,1,94.98
+1444,2024-01-26,Bongani Zulu,Truck,Johannesburg,Pretoria,Urban,55.8,7.9,96.0,26.0,5.0,Completed,Customer not available,0.14157706093189965,1,94.88
+1050,2024-01-23,Lerato Mahlangu,Minibus,Bloemfontein,Kimberley,Highway,162.0,19.4,224.0,5.0,5.0,Completed,Customer not available,0.11975308641975307,1,95.67
+1334,2024-06-24,Zanele Buthelezi,Bakkie,Cape Town,Paarl,Highway,67.7,6.4,122.0,24.0,4.0,Completed,None,0.09453471196454949,1,88.58
+1002,2024-01-31,Mandla Cele,Bakkie,Cape Town,Stellenbosch,Highway,53.6,4.7,88.0,9.0,4.0,Completed,All good,0.08768656716417911,1,88.83
+1278,2024-01-14,Kagiso Sithole,Minibus,Pretoria,Midrand,Urban,33.3,3.3,120.0,25.0,1.0,Late,Customer not available,0.0990990990990991,0,24.42
+1395,2024-01-14,Sifiso Zwane,Truck,Cape Town,Stellenbosch,Highway,57.4,7.1,102.0,30.0,5.0,Completed,late due to traffic,0.12369337979094076,1,95.53
+1091,2024-07-05,Lungelo Nkosi,Minibus,Cape Town,Stellenbosch,Highway,52.5,6.0,105.0,5.0,5.0,Completed,None,0.11428571428571428,1,95.87
+1402,2024-08-04,Kagiso Sithole,Bakkie,Johannesburg,Soweto,Urban,58.9,2.8,122.0,0.0,4.0,Cancelled,late due to traffic,0.04753820033955857,0,50.28
+1261,2024-01-06,Sibusiso Hadebe,Van,Johannesburg,Pretoria,Urban,53.8,4.2,135.0,20.0,1.0,Late,Customer not available,0.07806691449814127,0,25.18
+1187,2024-05-03,Nhlanhla Ndlovu,Bakkie,Bloemfontein,Kimberley,Highway,187.6,20.0,337.0,21.0,5.0,Completed,None,0.10660980810234542,1,96.15
+1383,2024-03-05,Zanele Buthelezi,Van,Johannesburg,Pretoria,Urban,55.7,4.9,91.0,5.0,5.0,Completed,Customer not available,0.08797127468581688,1,96.82
+1043,2024-06-18,Lindiwe Dube,Truck,Cape Town,Stellenbosch,Highway,55.2,6.7,122.0,14.0,4.0,Failed,Traffic delay on N1,0.1213768115942029,0,47.61
+1047,2024-06-10,Thabo Mokoena,Minibus,Polokwane,Tzaneen,Rural,86.1,9.7,147.0,22.0,4.0,Completed,Vehicle breakdown - tyre,0.11265969802555169,1,87.93
+1220,2024-03-26,Tshepiso Molefe,Truck,Johannesburg,Soweto,Urban,24.0,2.8,45.0,5.0,5.0,Completed,None,0.11666666666666665,1,95.78
+1498,2024-04-24,Lerato Mahlangu,Truck,Bloemfontein,Kimberley,Highway,168.7,19.9,393.0,5.0,3.0,Late,Traffic delay on N1,0.11796087729697688,0,39.74
+1403,2024-04-26,Andile Khumalo,Van,Durban,Pietermaritzburg,Highway,84.4,5.8,220.0,13.0,3.0,Late,GPS offline for part of route,0.06872037914691942,0,41.52
+1379,2024-02-07,Andile Khumalo,Van,Johannesburg,Soweto,Urban,24.5,2.1,90.0,20.0,1.0,Late,Customer not available,0.08571428571428572,0,24.9
+1055,2024-06-03,Sifiso Zwane,Truck,Cape Town,Paarl,Highway,66.6,9.2,122.0,0.0,4.0,Cancelled,None,0.13813813813813813,0,47.01
+1078,2024-02-20,Sanele Radebe,Truck,Cape Town,Paarl,Highway,64.4,9.3,122.0,23.0,4.0,Failed,late due to traffic,0.14440993788819875,0,46.78
+1248,2024-05-31,Sanele Radebe,Van,Johannesburg,Sandton,Urban,20.6,1.5,75.0,15.0,1.0,Late,None,0.07281553398058252,0,25.37
+1208,2024-02-13,Zanele Buthelezi,Bakkie,Cape Town,Stellenbosch,Highway,54.6,5.4,125.0,4.0,2.0,Late,Vehicle breakdown - tyre,0.09890109890109891,0,32.43
+1239,2024-02-29,Nomsa Shabalala,Truck,Port Elizabeth,East London,Highway,301.7,40.2,620.0,9.0,4.0,Late,None,0.13324494530991052,0,47.19
+1171,2024-02-28,Andile Khumalo,Truck,Johannesburg,Soweto,Urban,25.6,2.9,109.0,29.0,2.0,Late,Traffic delay on N1,0.11328124999999999,0,31.91
+1494,2024-05-28,Sipho Dlamini,Truck,Durban,Richards Bay,Highway,160.2,22.4,398.0,20.0,2.0,Late,None,0.13982521847690388,0,30.95
+1086,2024-04-18,Phindile Nkosi,Bakkie,Cape Town,Stellenbosch,Highway,52.4,5.4,90.0,23.0,3.0,Completed,None,0.10305343511450382,1,80.28
+1158,2024-06-28,Lindiwe Dube,Truck,Polokwane,Tzaneen,Rural,84.3,9.6,164.0,9.0,5.0,Completed,Traffic delay on N1,0.11387900355871886,1,95.88
+1416,2024-04-22,Lerato Mahlangu,Van,Johannesburg,Krugersdorp,Urban,39.9,3.7,69.0,24.0,5.0,Completed,None,0.09273182957393485,1,96.65
+1310,2024-06-24,Nhlanhla Ndlovu,Van,Durban,Pietermaritzburg,Highway,86.1,6.1,122.0,30.0,4.0,Failed,Rerouted due to roadworks,0.07084785133565621,0,49.44
+1371,2024-03-01,Nhlanhla Ndlovu,Bakkie,Pretoria,Midrand,Urban,32.7,3.3,59.0,11.0,4.0,Completed,None,0.10091743119266054,1,88.35
+1472,2024-03-05,Mandla Cele,Bakkie,Cape Town,Paarl,Highway,61.7,5.3,122.0,28.0,2.0,Late,None,0.0858995137763371,0,32.9
+1138,2024-02-04,Sanele Radebe,Truck,Bloemfontein,Kimberley,Highway,58.9,26.8,315.0,25.0,5.0,Completed,None,0.45500848896434637,1,83.56
+1318,2024-08-01,Sipho Dlamini,Bakkie,Durban,Richards Bay,Highway,167.9,17.3,374.0,19.0,2.0,Late,Traffic delay on N1,0.10303752233472305,0,32.28
+1463,2024-06-08,Mandla Cele,Minibus,Cape Town,Stellenbosch,Highway,58.5,5.4,116.0,27.0,4.0,Completed,Customer not available,0.09230769230769231,1,88.66
+1369,2024-01-25,Andile Khumalo,Truck,Port Elizabeth,East London,Highway,327.6,45.5,457.0,23.0,5.0,Completed,Vehicle breakdown - tyre,0.13888888888888887,1,94.98
+1471,2024-05-03,Lungelo Nkosi,Truck,Pretoria,Midrand,Urban,32.8,4.6,79.0,13.0,2.0,Late,None,0.1402439024390244,0,30.93
+1440,2024-02-28,Sibusiso Hadebe,Bakkie,Durban,Richards Bay,Highway,175.7,18.3,122.0,8.0,4.0,Failed,None,0.10415480933409221,0,48.24
+1229,2024-03-03,Andile Khumalo,Bakkie,Polokwane,Tzaneen,Rural,84.4,8.7,170.0,6.0,3.0,Late,Traffic delay on N1,0.10308056872037913,0,40.28
+1359,2024-09-05,Sibusiso Hadebe,Minibus,Johannesburg,Soweto,Urban,25.9,2.3,108.0,8.0,4.0,Late,None,0.0888030888030888,0,48.79
+1159,2024-06-27,Tshepiso Molefe,Minibus,Johannesburg,Pretoria,Urban,53.5,6.1,92.0,28.0,4.0,Completed,Vehicle breakdown - tyre,0.11401869158878504,1,87.88
+1140,2024-06-27,Kagiso Sithole,Truck,Johannesburg,Sandton,Urban,20.1,2.6,49.0,19.0,5.0,Completed,Vehicle breakdown - tyre,0.12935323383084577,1,95.33
+1479,2024-04-18,Zanele Buthelezi,Truck,Cape Town,Paarl,Highway,66.2,7.8,122.0,16.0,4.0,Failed,None,0.11782477341389727,0,47.74
+1353,2024-03-16,Thabo Mokoena,Bakkie,Durban,Richards Bay,Highway,180.3,18.6,122.0,0.0,4.0,Cancelled,All good,0.10316139767054909,0,48.27
+1203,2024-03-23,Zanele Buthelezi,Truck,Polokwane,Tzaneen,Rural,93.8,13.2,122.0,14.0,5.0,Completed,None,0.14072494669509594,1,94.91
+1300,2024-03-27,Phindile Nkosi,Van,Polokwane,Tzaneen,Rural,83.6,7.2,151.0,25.0,5.0,Completed,Rerouted due to roadworks,0.0861244019138756,1,96.89
+1452,2024-02-25,Nomsa Shabalala,Truck,Johannesburg,Krugersdorp,Urban,42.4,4.4,77.0,27.0,3.0,Completed,None,0.1037735849056604,1,80.25
+1262,2024-06-06,Lindiwe Dube,Truck,Pretoria,Midrand,Urban,34.8,4.2,122.0,23.0,4.0,Failed,Traffic delay on N1,0.12068965517241381,0,47.64
+1131,2024-04-28,Andile Khumalo,Truck,Johannesburg,Sandton,Urban,19.5,2.2,122.0,0.0,4.0,Cancelled,None,0.11282051282051284,0,47.92
+1233,2024-02-25,Sipho Dlamini,Truck,Port Elizabeth,East London,Highway,0.0,0.0,23.0,7.0,3.0,Late,Traffic delay on N1,,0,
+1414,2024-04-06,Lindiwe Dube,Van,Johannesburg,Krugersdorp,Urban,39.2,3.7,70.0,28.0,5.0,Completed,None,0.09438775510204081,1,96.59
+1075,2024-04-06,Nomsa Shabalala,Truck,Durban,Pietermaritzburg,Highway,78.7,9.5,131.0,23.0,4.0,Completed,None,0.1207115628970775,1,87.64
+1381,2024-06-22,Thabo Mokoena,Van,Johannesburg,Soweto,Urban,23.9,1.8,63.0,30.0,5.0,Completed,Customer not available,0.07531380753138076,1,97.28
+1496,2024-02-28,Andile Khumalo,Van,Johannesburg,Soweto,Urban,58.9,1.8,122.0,0.0,4.0,Cancelled,None,0.030560271646859084,0,50.9
+1382,2024-03-12,Sibusiso Hadebe,Minibus,Cape Town,Paarl,Highway,62.6,5.4,122.0,8.0,4.0,Failed,None,0.08626198083067094,0,48.88
+1217,2024-04-27,Lerato Mahlangu,Bakkie,Port Elizabeth,East London,Highway,329.2,37.0,122.0,0.0,4.0,Cancelled,None,0.11239368165249089,0,47.94
+1182,2024-02-09,Mpho Motsepe,Van,Cape Town,Stellenbosch,Highway,53.2,4.1,103.0,6.0,5.0,Completed,Rerouted due to roadworks,0.07706766917293233,1,97.22
+1259,2024-03-30,Nhlanhla Ndlovu,Truck,Port Elizabeth,East London,Highway,311.1,31.8,770.0,3.0,2.0,Late,None,0.10221793635486981,0,32.31
+1173,2024-01-20,Kagiso Sithole,Truck,Johannesburg,Krugersdorp,Urban,37.1,4.2,122.0,14.0,4.0,Failed,All good,0.11320754716981132,0,47.91
+1118,2024-03-27,Kagiso Sithole,Van,Johannesburg,Soweto,Urban,26.1,2.2,58.0,16.0,5.0,Completed,Traffic delay on N1,0.0842911877394636,1,96.95
+1197,2024-05-22,Lindiwe Dube,Van,Polokwane,Tzaneen,Rural,88.0,6.5,122.0,0.0,4.0,Cancelled,late due to traffic,0.07386363636363637,0,49.33
+1084,2024-06-06,Mandla Cele,Van,Johannesburg,Soweto,Urban,25.9,1.9,52.0,16.0,4.0,Completed,late due to traffic,0.07335907335907337,1,89.35
+1080,2024-05-29,Thulani Mkhize,Minibus,Durban,Richards Bay,Highway,158.4,18.9,333.0,17.0,2.0,Late,Rerouted due to roadworks,0.11931818181818181,0,31.69
+1362,2024-05-02,Thabo Mokoena,Bakkie,Polokwane,Tzaneen,Rural,87.1,7.7,138.0,13.0,4.0,Completed,Rerouted due to roadworks,0.08840413318025259,1,88.81
+1344,2024-09-02,Sipho Dlamini,Van,Johannesburg,Krugersdorp,Urban,42.1,2.9,64.0,14.0,5.0,Completed,late due to traffic,0.0688836104513064,1,97.51
+1288,2024-02-08,Lindiwe Dube,Minibus,Cape Town,Stellenbosch,Highway,53.5,6.0,122.0,0.0,4.0,Cancelled,GPS offline for part of route,0.11214953271028037,0,47.95
+1478,2024-04-21,Lindiwe Dube,Van,Cape Town,Paarl,Highway,66.5,6.1,118.0,27.0,4.0,Completed,Traffic delay on N1,0.09172932330827067,1,88.69
+1234,2024-12-03,Andile Khumalo,Bakkie,Pretoria,Midrand,Urban,33.6,3.2,113.0,24.0,3.0,Late,All good,0.09523809523809523,0,40.56
+1406,2024-01-17,Siyanda Mthembu,Bakkie,Johannesburg,Sandton,Urban,58.9,1.6,67.0,4.0,2.0,Late,None,0.027164685908319188,0,35.02
+1162,2024-09-04,Nhlanhla Ndlovu,Minibus,Durban,Pietermaritzburg,Highway,86.0,9.4,166.0,20.0,5.0,Completed,None,0.10930232558139535,1,96.05
+1270,2024-04-11,Sibusiso Hadebe,Truck,Durban,Richards Bay,Highway,169.3,22.5,428.0,19.0,2.0,Late,None,0.13290017720023625,0,31.2
+1268,2024-01-27,Andile Khumalo,Van,Durban,Pietermaritzburg,Highway,73.8,6.5,138.0,5.0,5.0,Completed,Customer not available,0.0880758807588076,1,96.82
+1036,2024-06-28,Sibusiso Hadebe,Van,Johannesburg,Sandton,Urban,20.4,1.8,45.0,21.0,4.0,Completed,All good,0.08823529411764706,1,88.81
+1331,2024-03-24,Thulani Mkhize,Van,Cape Town,Paarl,Highway,62.0,5.6,122.0,14.0,4.0,Failed,None,0.09032258064516129,0,48.74
+1354,2024-05-22,Mandla Cele,Truck,Durban,Richards Bay,Highway,163.5,20.2,223.0,4.0,5.0,Completed,Rerouted due to roadworks,0.1235474006116208,1,95.54
+1237,2024-05-27,Sanele Radebe,Van,Cape Town,Paarl,Highway,61.9,4.9,109.0,24.0,5.0,Completed,Traffic delay on N1,0.0791599353796446,1,97.14
+1298,2024-01-23,Andile Khumalo,Van,Pretoria,Midrand,Urban,35.4,2.8,122.0,2.0,5.0,Completed,None,0.0790960451977401,1,97.14
+1141,2024-02-22,Nomsa Shabalala,Minibus,Cape Town,Stellenbosch,Highway,52.4,5.9,94.0,15.0,4.0,Completed,All good,0.11259541984732825,1,87.93
+1375,2024-02-01,Nomsa Shabalala,Bakkie,Durban,Pietermaritzburg,Highway,82.3,7.2,253.0,2.0,2.0,Late,All good,0.08748481166464156,0,32.84
+1439,2024-05-23,Thabo Mokoena,Van,Johannesburg,Soweto,Urban,25.7,2.4,122.0,6.0,4.0,Failed,Rerouted due to roadworks,0.0933852140077821,0,48.63
+1021,2024-02-25,Siyanda Mthembu,Truck,Bloemfontein,Kimberley,Highway,178.3,18.9,456.0,7.0,2.0,Late,Customer not available,0.10600112170499157,0,32.17
+1398,2024-04-28,Tshepiso Molefe,Van,Johannesburg,Soweto,Urban,24.3,2.0,122.0,3.0,4.0,Failed,None,0.0823045267489712,0,49.03
+1388,2024-04-24,Sifiso Zwane,Bakkie,Polokwane,Tzaneen,Rural,92.7,8.8,164.0,27.0,4.0,Completed,All good,0.09492988133764833,1,88.57
+1191,2024-04-02,Phindile Nkosi,Truck,Bloemfontein,Kimberley,Highway,164.8,19.5,253.0,10.0,4.0,Completed,All good,0.11832524271844659,1,87.72
+1123,2024-04-04,Thabo Mokoena,Truck,Cape Town,Stellenbosch,Highway,58.9,6.8,108.0,14.0,5.0,Completed,Customer not available,0.11544991511035653,1,95.83
+1092,2024-03-20,Andile Khumalo,Van,Johannesburg,Pretoria,Urban,61.5,5.0,122.0,0.0,4.0,Cancelled,None,0.08130081300813008,0,49.06
+1460,2024-03-31,Phindile Nkosi,Minibus,Cape Town,Stellenbosch,Highway,57.8,5.1,122.0,0.0,4.0,Cancelled,Customer not available,0.08823529411764705,0,48.81
+1207,2024-04-29,Sanele Radebe,Van,Durban,Richards Bay,Highway,166.2,14.3,230.0,13.0,4.0,Completed,GPS offline for part of route,0.08604091456077016,1,88.89
+1453,2024-05-24,Sanele Radebe,Van,Cape Town,Paarl,Highway,60.4,4.8,118.0,23.0,3.0,Completed,Traffic delay on N1,0.07947019867549669,1,81.13
+1238,2024-05-29,Zanele Buthelezi,Truck,Polokwane,Tzaneen,Rural,87.8,12.0,122.0,30.0,4.0,Completed,None,0.1366742596810934,1,87.06
+1459,2024-03-13,Sibusiso Hadebe,Bakkie,Cape Town,Stellenbosch,Highway,55.1,5.2,94.0,24.0,5.0,Completed,late due to traffic,0.09437386569872959,1,96.59
+1177,2024-03-03,Lungelo Nkosi,Minibus,Johannesburg,Soweto,Urban,24.1,2.5,64.0,8.0,4.0,Completed,Vehicle breakdown - tyre,0.10373443983402489,1,88.25
+1213,2024-03-04,Phindile Nkosi,Truck,Polokwane,Tzaneen,Rural,86.5,10.8,135.0,11.0,5.0,Completed,late due to traffic,0.12485549132947978,1,95.49
+1046,2024-03-29,Mandla Cele,Bakkie,Port Elizabeth,East London,Highway,334.8,38.5,122.0,8.0,4.0,Failed,All good,0.11499402628434886,0,47.84
+1420,2024-05-26,Sanele Radebe,Truck,Polokwane,Tzaneen,Rural,92.3,9.9,122.0,23.0,4.0,Failed,None,0.10725893824485375,0,48.12
+1286,2024-03-08,Lungelo Nkosi,Bakkie,Bloemfontein,Kimberley,Highway,0.0,0.0,46.0,28.0,2.0,Late,Customer not available,,0,
+1432,2024-04-03,Thabo Mokoena,Van,Pretoria,Midrand,Urban,32.9,2.7,122.0,0.0,4.0,Cancelled,None,0.08206686930091187,0,49.03
+1325,2024-04-02,Nomsa Shabalala,Minibus,Durban,Richards Bay,Highway,164.0,18.4,122.0,0.0,4.0,Cancelled,Rerouted due to roadworks,0.1121951219512195,0,47.95
+1166,2024-04-23,Nomsa Shabalala,Bakkie,Cape Town,Stellenbosch,Highway,51.6,4.5,122.0,3.0,5.0,Completed,GPS offline for part of route,0.0872093023255814,1,96.85
+1418,2024-06-16,Lungelo Nkosi,Minibus,Johannesburg,Soweto,Urban,24.1,2.6,122.0,1.0,4.0,Failed,None,0.10788381742738588,0,48.1
+1484,2024-09-03,Bongani Zulu,Truck,Durban,Richards Bay,Highway,167.2,20.1,334.0,4.0,2.0,Late,late due to traffic,0.1202153110047847,0,31.66
+1290,2024-01-17,Sifiso Zwane,Van,Pretoria,Midrand,Urban,34.9,3.3,119.0,1.0,2.0,Late,None,0.09455587392550144,0,32.58
+1390,2024-05-27,Nhlanhla Ndlovu,Minibus,Johannesburg,Krugersdorp,Urban,39.2,4.4,141.0,15.0,2.0,Late,Vehicle breakdown - tyre,0.11224489795918367,0,31.94
+1241,2024-04-07,Lungelo Nkosi,Van,Pretoria,Midrand,Urban,36.2,2.5,111.0,24.0,4.0,Late,None,0.06906077348066297,0,49.5
+1102,2024-10-01,Mandla Cele,Minibus,Durban,Richards Bay,Highway,174.7,19.7,289.0,10.0,4.0,Completed,Rerouted due to roadworks,0.11276473955352033,1,87.93
+1445,2024-04-15,Andile Khumalo,Truck,Johannesburg,Soweto,Urban,25.2,2.6,122.0,0.0,4.0,Cancelled,None,0.10317460317460318,0,48.27
+1328,2024-05-27,Nomsa Shabalala,Truck,Johannesburg,Krugersdorp,Urban,38.0,4.6,77.0,21.0,4.0,Completed,Traffic delay on N1,0.12105263157894736,1,87.63
+1076,2024-02-29,Lungelo Nkosi,Bakkie,Cape Town,Stellenbosch,Highway,54.3,5.9,150.0,30.0,3.0,Late,None,0.10865561694290977,0,40.07
+1400,2024-01-04,Andile Khumalo,Minibus,Johannesburg,Soweto,Urban,26.4,2.9,122.0,20.0,4.0,Failed,None,0.10984848484848485,0,48.03
+1064,2024-03-30,Lungelo Nkosi,Minibus,Polokwane,Tzaneen,Rural,94.2,11.0,289.0,7.0,4.0,Late,All good,0.11677282377919321,0,47.78
+1469,2024-04-10,Siyanda Mthembu,Bakkie,Cape Town,Paarl,Highway,60.8,6.9,122.0,13.0,5.0,Completed,None,0.11348684210526316,1,95.9
+1410,2024-03-04,Siyanda Mthembu,Truck,Johannesburg,Krugersdorp,Urban,38.4,4.2,122.0,0.0,4.0,Cancelled,late due to traffic,0.10937500000000001,0,48.05
+1320,2024-10-02,Sanele Radebe,Minibus,Johannesburg,Krugersdorp,Urban,41.0,3.9,122.0,7.0,4.0,Completed,All good,0.0951219512195122,1,88.56
+1004,2024-05-12,Kagiso Sithole,Van,Bloemfontein,Kimberley,Highway,182.7,13.6,300.0,3.0,4.0,Completed,All good,0.07443897099069513,1,89.31
+1034,2024-05-04,Bongani Zulu,Minibus,Johannesburg,Sandton,Urban,20.6,1.9,64.0,8.0,3.0,Completed,Vehicle breakdown - tyre,0.09223300970873785,1,80.67
+1240,2024-03-31,Sifiso Zwane,Truck,Durban,Pietermaritzburg,Highway,74.5,9.7,122.0,0.0,4.0,Cancelled,Rerouted due to roadworks,0.13020134228187918,0,47.3
+1120,2024-02-05,Tshepiso Molefe,Minibus,Johannesburg,Soweto,Urban,25.6,2.5,72.0,14.0,4.0,Completed,None,0.09765625,1,88.47
+1244,2024-05-24,Mandla Cele,Minibus,Durban,Pietermaritzburg,Highway,85.5,8.1,122.0,4.0,4.0,Failed,All good,0.09473684210526315,0,48.58
+1351,2024-03-06,Sanele Radebe,Truck,Johannesburg,Sandton,Urban,20.9,2.5,55.0,21.0,5.0,Completed,Rerouted due to roadworks,0.11961722488038279,1,95.68
+1326,2024-06-24,Phindile Nkosi,Bakkie,Durban,Pietermaritzburg,Highway,80.4,7.5,122.0,13.0,4.0,Failed,Customer not available,0.09328358208955223,0,48.63
+1133,2024-11-03,Sifiso Zwane,Truck,Johannesburg,Sandton,Urban,21.2,2.7,52.0,16.0,4.0,Completed,Vehicle breakdown - tyre,0.12735849056603774,1,87.4
+1146,2024-12-01,Sipho Dlamini,Bakkie,Johannesburg,Soweto,Urban,25.1,2.8,122.0,6.0,4.0,Failed,Vehicle breakdown - tyre,0.11155378486055775,0,47.97
+1474,2024-06-28,Mandla Cele,Minibus,Durban,Richards Bay,Highway,161.8,18.5,284.0,26.0,3.0,Completed,GPS offline for part of route,0.11433868974042026,1,79.87
+1109,2024-03-14,Thabo Mokoena,Minibus,Johannesburg,Sandton,Urban,18.6,1.6,54.0,21.0,3.0,Late,None,0.08602150537634408,0,40.89
+1306,2024-02-22,Nomsa Shabalala,Bakkie,Bloemfontein,Kimberley,Highway,171.2,17.8,122.0,0.0,4.0,Cancelled,None,0.10397196261682244,0,48.24
+1386,2024-03-15,Lindiwe Dube,Minibus,Bloemfontein,Kimberley,Highway,162.8,16.0,236.0,15.0,4.0,Completed,None,0.09828009828009827,1,88.45
+1074,2024-06-06,Thulani Mkhize,Van,Bloemfontein,Kimberley,Highway,182.7,14.8,122.0,29.0,5.0,Completed,late due to traffic,0.08100711548987412,1,97.07
+1442,2024-06-05,Lindiwe Dube,Minibus,Johannesburg,Sandton,Urban,20.4,2.1,49.0,19.0,4.0,Completed,None,0.10294117647058824,1,88.28
+1495,2024-10-06,Lungelo Nkosi,Bakkie,Johannesburg,Pretoria,Urban,58.9,6.7,122.0,0.0,4.0,Cancelled,Customer not available,0.11375212224108659,0,47.89
+1342,2024-03-25,Sifiso Zwane,Truck,Durban,Pietermaritzburg,Highway,800.0,85.5,1936.0,13.0,2.0,Late,None,0.106875,0,32.14
+1263,2024-01-13,Sibusiso Hadebe,Truck,Johannesburg,Krugersdorp,Urban,39.9,5.5,131.0,5.0,2.0,Late,GPS offline for part of route,0.13784461152882205,0,31.02
+1015,2024-10-06,Lungelo Nkosi,Minibus,Bloemfontein,Kimberley,Highway,170.3,15.3,122.0,23.0,4.0,Completed,None,0.08984145625366999,1,88.75
+1110,2024-06-23,Lungelo Nkosi,Bakkie,Bloemfontein,Kimberley,Highway,161.9,19.0,318.0,5.0,2.0,Late,All good,0.11735639283508338,0,31.76
+1112,2024-05-18,Sifiso Zwane,Van,Durban,Pietermaritzburg,Highway,75.6,6.6,127.0,12.0,4.0,Completed,None,0.0873015873015873,1,88.85
+1337,2024-03-04,Sifiso Zwane,Truck,Bloemfontein,Kimberley,Highway,187.6,21.7,273.0,26.0,5.0,Completed,None,0.11567164179104478,1,95.82
+1088,2024-01-29,Sifiso Zwane,Minibus,Johannesburg,Soweto,Urban,23.1,2.7,122.0,7.0,4.0,Failed,All good,0.11688311688311688,0,47.78
+1297,2024-04-20,Sibusiso Hadebe,Bakkie,Johannesburg,Krugersdorp,Urban,38.8,4.4,73.0,25.0,5.0,Completed,late due to traffic,0.11340206185567012,1,95.9
+1488,2024-05-08,Zanele Buthelezi,Bakkie,Durban,Richards Bay,Highway,168.9,19.2,443.0,25.0,3.0,Late,None,0.11367673179396091,0,39.89
+1152,2024-02-27,Sibusiso Hadebe,Truck,Johannesburg,Sandton,Urban,21.4,2.2,50.0,3.0,4.0,Completed,None,0.10280373831775702,1,88.29
+1068,2024-05-02,Phindile Nkosi,Van,Pretoria,Midrand,Urban,35.7,3.3,122.0,2.0,4.0,Failed,Customer not available,0.09243697478991596,0,48.66
+1087,2024-05-17,Lindiwe Dube,Minibus,Cape Town,Stellenbosch,Highway,57.8,5.7,178.0,26.0,2.0,Late,All good,0.09861591695501731,0,32.44
+1322,2024-03-19,Siyanda Mthembu,Van,Durban,Pietermaritzburg,Highway,76.1,5.7,129.0,14.0,5.0,Completed,All good,0.07490144546649147,1,97.29
+1336,2024-03-21,Sipho Dlamini,Van,Durban,Richards Bay,Highway,169.9,12.0,235.0,22.0,5.0,Completed,None,0.07062978222483814,1,97.45
+1007,2024-04-04,Sipho Dlamini,Bakkie,Polokwane,Tzaneen,Rural,88.0,10.5,137.0,19.0,4.0,Completed,GPS offline for part of route,0.11931818181818182,1,87.69
+1490,2024-04-22,Lerato Mahlangu,Truck,Johannesburg,Soweto,Urban,26.3,2.8,98.0,12.0,3.0,Late,Customer not available,0.10646387832699619,0,40.15
+1236,2024-05-10,Tshepiso Molefe,Truck,Pretoria,Midrand,Urban,37.6,5.0,122.0,0.0,4.0,Cancelled,Vehicle breakdown - tyre,0.13297872340425532,0,47.19
+1347,2024-04-05,Thulani Mkhize,Minibus,Johannesburg,Sandton,Urban,58.9,2.4,55.0,6.0,4.0,Completed,Traffic delay on N1,0.04074702886247878,1,90.53
+1230,2024-03-01,Tshepiso Molefe,Truck,Polokwane,Tzaneen,Rural,96.2,13.2,177.0,18.0,4.0,Completed,None,0.1372141372141372,1,87.04
+1465,2024-03-21,Thulani Mkhize,Minibus,Bloemfontein,Kimberley,Highway,184.2,18.4,376.0,14.0,1.0,Late,None,0.0998914223669924,0,24.39
+1332,2024-05-14,Thulani Mkhize,Bakkie,Pretoria,Midrand,Urban,36.2,4.0,113.0,2.0,1.0,Late,None,0.11049723756906077,0,24.01
+1267,2024-01-22,Thabo Mokoena,Bakkie,Johannesburg,Pretoria,Urban,53.6,5.4,122.0,13.0,4.0,Failed,Vehicle breakdown - tyre,0.10074626865671642,0,48.36
+1111,2024-01-11,Lungelo Nkosi,Bakkie,Durban,Richards Bay,Highway,179.2,17.4,324.0,25.0,4.0,Completed,None,0.09709821428571429,1,88.49
+1365,2024-02-28,Mpho Motsepe,Truck,Polokwane,Tzaneen,Rural,84.6,9.1,169.0,7.0,5.0,Completed,Traffic delay on N1,0.10756501182033097,1,96.11
+1305,2024-06-19,Andile Khumalo,Minibus,Cape Town,Stellenbosch,Highway,52.0,4.9,122.0,0.0,4.0,Cancelled,Traffic delay on N1,0.09423076923076924,0,48.59
+1486,2024-05-22,Lerato Mahlangu,Bakkie,Port Elizabeth,East London,Highway,310.2,34.0,507.0,23.0,5.0,Completed,None,0.10960670535138621,1,96.04
+1053,2024-01-26,Bongani Zulu,Truck,Bloemfontein,Kimberley,Highway,183.1,23.2,254.0,24.0,3.0,Completed,late due to traffic,0.12670671764063354,1,79.42
+1058,2024-02-23,Kagiso Sithole,Van,Johannesburg,Pretoria,Urban,61.9,4.8,122.0,0.0,4.0,Cancelled,Traffic delay on N1,0.07754442649434572,0,49.2
+1404,2024-05-26,Lerato Mahlangu,Minibus,Port Elizabeth,East London,Highway,290.6,30.5,122.0,0.0,4.0,Cancelled,late due to traffic,0.10495526496902959,0,48.21
+1114,2024-04-04,Kagiso Sithole,Bakkie,Cape Town,Paarl,Highway,62.4,5.8,122.0,16.0,4.0,Failed,Vehicle breakdown - tyre,0.09294871794871795,0,48.64
+1218,2024-01-19,Siyanda Mthembu,Truck,Cape Town,Paarl,Highway,64.7,6.7,117.0,4.0,5.0,Completed,None,0.1035548686244204,1,96.26
+1437,2024-02-10,Zanele Buthelezi,Bakkie,Johannesburg,Soweto,Urban,26.5,2.4,87.0,30.0,2.0,Late,None,0.09056603773584905,0,32.73
+1005,2024-05-25,Mpho Motsepe,Bakkie,Durban,Richards Bay,Highway,172.3,16.8,410.0,2.0,1.0,Late,None,0.0975043528728961,0,24.48
+1127,2024-01-15,Mandla Cele,Minibus,Cape Town,Paarl,Highway,67.8,6.7,122.0,0.0,4.0,Cancelled,None,0.09882005899705015,0,48.43
+1226,2024-01-18,Tshepiso Molefe,Minibus,Pretoria,Midrand,Urban,37.4,4.5,122.0,0.0,4.0,Cancelled,Customer not available,0.12032085561497327,0,47.65
+1157,2024-06-10,Nhlanhla Ndlovu,Van,Bloemfontein,Kimberley,Highway,186.5,17.5,365.0,18.0,2.0,Late,GPS offline for part of route,0.0938337801608579,0,32.61
+1319,2024-03-11,Siyanda Mthembu,Bakkie,Polokwane,Tzaneen,Rural,92.0,11.0,256.0,10.0,4.0,Late,GPS offline for part of route,0.11956521739130435,0,47.68
+1272,2024-03-01,Kagiso Sithole,Bakkie,Durban,Pietermaritzburg,Highway,75.8,8.0,122.0,0.0,4.0,Cancelled,GPS offline for part of route,0.10554089709762533,0,48.19
+1376,2024-04-29,Nomsa Shabalala,Bakkie,Polokwane,Tzaneen,Rural,85.1,8.6,135.0,21.0,5.0,Completed,None,0.10105757931844889,1,96.35
+1346,2024-05-20,Sibusiso Hadebe,Bakkie,Pretoria,Midrand,Urban,34.5,4.1,122.0,0.0,4.0,Cancelled,GPS offline for part of route,0.11884057971014492,0,47.71
+1301,2024-03-18,Thabo Mokoena,Bakkie,Bloemfontein,Kimberley,Highway,173.0,17.0,248.0,15.0,4.0,Completed,Vehicle breakdown - tyre,0.09826589595375723,1,88.45
+1077,2024-07-01,Sipho Dlamini,Minibus,Pretoria,Midrand,Urban,36.6,3.6,84.0,5.0,3.0,Completed,Customer not available,0.09836065573770492,1,80.45
+1464,2024-04-05,Andile Khumalo,Minibus,Bloemfontein,Kimberley,Highway,167.1,19.9,443.0,20.0,3.0,Late,None,0.11909036505086774,0,39.7
+1151,2024-02-21,Nomsa Shabalala,Truck,Johannesburg,Krugersdorp,Urban,37.2,4.2,71.0,15.0,3.0,Completed,None,0.11290322580645161,1,79.92
+1368,2024-11-03,Tshepiso Molefe,Minibus,Johannesburg,Soweto,Urban,26.6,2.9,48.0,21.0,5.0,Completed,GPS offline for part of route,0.10902255639097744,1,96.06
+1070,2024-02-22,Lungelo Nkosi,Van,Johannesburg,Soweto,Urban,23.6,1.9,89.0,30.0,4.0,Late,None,0.08050847457627118,0,49.09
+1009,2024-02-11,Kagiso Sithole,Minibus,Bloemfontein,Kimberley,Highway,187.2,19.7,122.0,14.0,2.0,Late,None,0.10523504273504274,0,32.2
+1215,2024-06-07,Siyanda Mthembu,Van,Johannesburg,Pretoria,Urban,59.2,4.8,100.0,18.0,4.0,Completed,None,0.08108108108108107,1,89.07
+1296,2024-05-12,Sipho Dlamini,Minibus,Durban,Pietermaritzburg,Highway,79.7,7.9,181.0,1.0,1.0,Late,Rerouted due to roadworks,0.09912170639899624,0,24.42
+1303,2024-09-01,Lerato Mahlangu,Minibus,Durban,Richards Bay,Highway,179.1,17.1,122.0,24.0,4.0,Failed,None,0.09547738693467338,0,48.55
+1304,2024-06-01,Thulani Mkhize,Van,Port Elizabeth,East London,Highway,309.7,29.5,512.0,19.0,5.0,Completed,None,0.09525347110106555,1,96.56
+1196,2024-06-22,Zanele Buthelezi,Van,Cape Town,Paarl,Highway,68.7,4.9,122.0,17.0,4.0,Failed,None,0.0713245997088792,0,49.42
+1167,2024-06-16,Sibusiso Hadebe,Bakkie,Pretoria,Midrand,Urban,32.7,3.2,122.0,0.0,4.0,Cancelled,GPS offline for part of route,0.09785932721712538,0,48.46
+1273,2024-05-29,Andile Khumalo,Minibus,Johannesburg,Krugersdorp,Urban,39.6,4.2,117.0,2.0,3.0,Late,All good,0.10606060606060606,0,40.17
+1483,2024-03-15,Andile Khumalo,Bakkie,Johannesburg,Soweto,Urban,25.1,2.8,122.0,22.0,4.0,Late,None,0.11155378486055775,0,47.97
+1355,2024-02-28,Sifiso Zwane,Bakkie,Johannesburg,Soweto,Urban,26.3,2.8,55.0,8.0,4.0,Completed,None,0.10646387832699619,1,88.15
+1202,2024-02-04,Mandla Cele,Truck,Pretoria,Midrand,Urban,58.9,4.9,122.0,16.0,1.0,Late,Vehicle breakdown - tyre,0.08319185059422751,0,24.99
+1450,2024-06-25,Andile Khumalo,Truck,Johannesburg,Sandton,Urban,21.1,2.8,42.0,28.0,3.0,Completed,Vehicle breakdown - tyre,0.13270142180094785,1,79.2
+1186,2024-04-25,Thabo Mokoena,Bakkie,Pretoria,Midrand,Urban,35.7,4.1,71.0,12.0,5.0,Completed,None,0.11484593837535012,1,95.85
+1096,2024-02-12,Lerato Mahlangu,Van,Cape Town,Stellenbosch,Highway,54.6,5.2,98.0,16.0,4.0,Completed,GPS offline for part of route,0.09523809523809523,1,88.56
+1363,2024-01-06,Mandla Cele,Minibus,Johannesburg,Sandton,Urban,21.3,1.8,105.0,8.0,2.0,Late,None,0.08450704225352113,0,32.95
+1264,2024-04-03,Tshepiso Molefe,Van,Durban,Richards Bay,Highway,162.1,14.2,445.0,26.0,2.0,Late,Rerouted due to roadworks,0.08760024676125848,0,32.83
+1142,2024-06-11,Sifiso Zwane,Van,Johannesburg,Pretoria,Urban,54.2,4.1,122.0,13.0,4.0,Failed,None,0.07564575645756456,0,49.27
+1190,2024-05-02,Mandla Cele,Minibus,Cape Town,Paarl,Highway,60.0,6.5,141.0,3.0,3.0,Late,Vehicle breakdown - tyre,0.10833333333333334,0,40.09
+1079,2024-04-16,Zanele Buthelezi,Truck,Port Elizabeth,East London,Highway,58.9,32.6,626.0,8.0,2.0,Late,Vehicle breakdown - tyre,0.5534804753820034,0,16.0
+1316,2024-05-18,Mandla Cele,Bakkie,Pretoria,Midrand,Urban,32.8,3.6,123.0,16.0,2.0,Late,None,0.10975609756097562,0,32.03
+1372,2024-01-17,Sibusiso Hadebe,Truck,Polokwane,Tzaneen,Rural,88.2,12.3,122.0,26.0,3.0,Completed,GPS offline for part of route,0.13945578231292519,1,78.96
+1250,2024-02-26,Lerato Mahlangu,Minibus,Port Elizabeth,East London,Highway,329.8,39.1,122.0,0.0,4.0,Cancelled,Customer not available,0.11855670103092783,0,47.72
+1441,2024-05-05,Mpho Motsepe,Truck,Johannesburg,Sandton,Urban,21.5,2.5,54.0,29.0,3.0,Completed,late due to traffic,0.11627906976744186,1,79.8
+1385,2024-04-22,Sipho Dlamini,Van,Cape Town,Stellenbosch,Highway,58.9,4.0,122.0,13.0,4.0,Failed,Traffic delay on N1,0.06791171477079797,0,49.55
+1367,2024-09-03,Sibusiso Hadebe,Truck,Bloemfontein,Kimberley,Highway,58.9,21.0,122.0,4.0,4.0,Failed,All good,0.35653650254668934,0,39.12
+1468,2024-12-06,Sipho Dlamini,Bakkie,Pretoria,Midrand,Urban,36.4,3.5,122.0,19.0,4.0,Failed,All good,0.09615384615384616,0,48.53
+1144,2024-01-10,Bongani Zulu,Minibus,Johannesburg,Pretoria,Urban,57.4,6.3,95.0,6.0,5.0,Completed,Rerouted due to roadworks,0.10975609756097561,1,96.03
+1249,2024-03-05,Bongani Zulu,Minibus,Port Elizabeth,East London,Highway,320.3,35.4,508.0,18.0,4.0,Completed,None,0.11052138620043708,1,88.01
+1211,2024-09-02,Kagiso Sithole,Van,Johannesburg,Soweto,Urban,25.5,1.8,122.0,4.0,4.0,Failed,GPS offline for part of route,0.07058823529411765,0,49.45
+1356,2024-01-16,Thulani Mkhize,Minibus,Johannesburg,Soweto,Urban,24.6,2.6,63.0,21.0,5.0,Completed,Rerouted due to roadworks,0.1056910569105691,1,96.18
+1028,2024-05-31,Sifiso Zwane,Truck,Polokwane,Tzaneen,Rural,87.3,11.0,122.0,19.0,4.0,Failed,None,0.12600229095074456,0,47.45
+1345,2024-04-12,Thulani Mkhize,Truck,Johannesburg,Soweto,Urban,58.9,2.5,63.0,16.0,4.0,Completed,GPS offline for part of route,0.042444821731748725,1,90.47
+1258,2024-02-03,Nhlanhla Ndlovu,Bakkie,Durban,Richards Bay,Highway,157.4,14.5,238.0,16.0,4.0,Completed,None,0.09212198221092757,1,88.67
+1164,2024-08-05,Thabo Mokoena,Minibus,Johannesburg,Soweto,Urban,25.9,2.8,53.0,13.0,4.0,Completed,Traffic delay on N1,0.10810810810810811,1,88.09
+1481,2024-06-16,Bongani Zulu,Bakkie,Pretoria,Midrand,Urban,37.2,4.4,80.0,17.0,5.0,Completed,Traffic delay on N1,0.11827956989247312,1,95.73
+1284,2024-03-03,Nomsa Shabalala,Minibus,Johannesburg,Soweto,Urban,25.3,2.3,56.0,11.0,4.0,Completed,late due to traffic,0.0909090909090909,1,88.72
+1188,2024-01-05,Phindile Nkosi,Bakkie,Durban,Pietermaritzburg,Highway,78.4,8.9,211.0,21.0,2.0,Late,None,0.11352040816326531,0,31.9
+1155,2024-05-26,Lindiwe Dube,Van,Johannesburg,Pretoria,Urban,54.2,4.2,122.0,0.0,4.0,Cancelled,Customer not available,0.07749077490774908,0,49.2
+1228,2024-03-28,Siyanda Mthembu,Van,Johannesburg,Sandton,Urban,20.1,1.6,59.0,29.0,5.0,Completed,Rerouted due to roadworks,0.07960199004975124,1,97.12
+1113,2024-04-17,Sipho Dlamini,Bakkie,Johannesburg,Sandton,Urban,20.9,2.4,38.0,3.0,4.0,Completed,Vehicle breakdown - tyre,0.11483253588516747,1,87.85
+1429,2024-03-23,Sanele Radebe,Truck,Cape Town,Stellenbosch,Highway,53.9,5.8,166.0,28.0,3.0,Late,Rerouted due to roadworks,0.10760667903525047,0,40.11
+1254,2024-04-10,Andile Khumalo,Minibus,Polokwane,Tzaneen,Rural,58.9,8.2,122.0,0.0,4.0,Cancelled,None,0.1392190152801358,0,46.97
+1106,2024-02-19,Thulani Mkhize,Bakkie,Durban,Richards Bay,Highway,182.7,19.6,122.0,15.0,4.0,Failed,None,0.10727969348659006,0,48.12
+1455,2024-03-18,Zanele Buthelezi,Bakkie,Johannesburg,Soweto,Urban,26.0,2.9,86.0,14.0,1.0,Late,Customer not available,0.11153846153846153,0,23.97
+1279,2024-01-08,Andile Khumalo,Truck,Bloemfontein,Kimberley,Highway,165.2,19.1,122.0,0.0,4.0,Cancelled,All good,0.1156174334140436,0,47.82
+1482,2024-05-14,Mpho Motsepe,Van,Johannesburg,Soweto,Urban,25.0,1.8,52.0,16.0,4.0,Completed,None,0.07200000000000001,1,89.4
+1063,2024-12-05,Thulani Mkhize,Minibus,Johannesburg,Krugersdorp,Urban,43.1,4.2,132.0,16.0,2.0,Late,late due to traffic,0.09744779582366589,0,32.48
+1349,2024-05-21,Nhlanhla Ndlovu,Van,Cape Town,Stellenbosch,Highway,57.3,4.7,88.0,27.0,4.0,Completed,None,0.08202443280977313,1,89.04
+1204,2024-02-20,Mandla Cele,Bakkie,Bloemfontein,Kimberley,Highway,176.8,18.8,122.0,25.0,4.0,Failed,All good,0.10633484162895927,0,48.16
+1475,2024-04-20,Phindile Nkosi,Van,Cape Town,Paarl,Highway,66.4,4.6,123.0,9.0,5.0,Completed,None,0.06927710843373493,1,97.5
+1150,2024-06-14,Sipho Dlamini,Minibus,Port Elizabeth,East London,Highway,286.8,30.4,122.0,8.0,4.0,Failed,late due to traffic,0.10599721059972105,0,48.17
+1126,2024-06-15,Lerato Mahlangu,Bakkie,Durban,Pietermaritzburg,Highway,82.3,7.3,256.0,28.0,3.0,Late,late due to traffic,0.08869987849331713,0,40.79
+1339,2024-02-22,Sibusiso Hadebe,Minibus,Cape Town,Paarl,Highway,60.7,6.1,176.0,14.0,2.0,Late,None,0.10049423393739702,0,32.37
+1161,2024-05-12,Sanele Radebe,Truck,Cape Town,Paarl,Highway,64.9,7.8,122.0,6.0,4.0,Completed,late due to traffic,0.12018489984591678,1,87.66
+1023,2024-04-28,Sifiso Zwane,Minibus,Cape Town,Stellenbosch,Highway,55.0,6.3,122.0,15.0,4.0,Failed,None,0.11454545454545455,0,47.86
+1145,2024-02-24,Thulani Mkhize,Truck,Johannesburg,Pretoria,Urban,55.2,7.7,147.0,18.0,3.0,Late,None,0.13949275362318841,0,38.96
+1093,2024-06-11,Mandla Cele,Truck,Pretoria,Midrand,Urban,33.2,4.4,119.0,19.0,1.0,Late,None,0.13253012048192772,0,23.21
+1315,2024-05-04,Lerato Mahlangu,Minibus,Bloemfontein,Kimberley,Highway,170.6,19.6,342.0,14.0,3.0,Late,Customer not available,0.11488862837045723,0,39.85
+1421,2024-03-11,Bongani Zulu,Bakkie,Durban,Richards Bay,Highway,183.0,19.8,402.0,17.0,3.0,Late,None,0.10819672131147541,0,40.09
+1392,2024-04-13,Siyanda Mthembu,Truck,Durban,Pietermaritzburg,Highway,74.6,10.0,122.0,0.0,4.0,Cancelled,late due to traffic,0.13404825737265416,0,47.16
+1040,2024-02-05,Thulani Mkhize,Truck,Johannesburg,Sandton,Urban,20.7,2.4,63.0,27.0,1.0,Late,None,0.11594202898550725,0,23.81
+1407,2024-04-27,Thulani Mkhize,Bakkie,Johannesburg,Krugersdorp,Urban,41.2,4.0,138.0,22.0,3.0,Late,None,0.0970873786407767,0,40.49
+1128,2024-03-24,Mpho Motsepe,Van,Cape Town,Paarl,Highway,62.6,5.7,122.0,13.0,4.0,Failed,Vehicle breakdown - tyre,0.09105431309904154,0,48.71
+1008,2024-05-18,Mandla Cele,Van,Johannesburg,Soweto,Urban,25.7,2.0,122.0,3.0,4.0,Completed,None,0.07782101167315175,1,89.19
+1024,2024-06-03,Lerato Mahlangu,Bakkie,Johannesburg,Soweto,Urban,23.3,2.1,58.0,3.0,5.0,Completed,GPS offline for part of route,0.09012875536480687,1,96.74
+1449,2024-03-15,Nomsa Shabalala,Van,Pretoria,Midrand,Urban,35.2,2.9,135.0,19.0,2.0,Late,Customer not available,0.08238636363636363,0,33.02
+1275,2024-05-30,Lindiwe Dube,Minibus,Cape Town,Paarl,Highway,67.4,7.1,122.0,13.0,4.0,Cancelled,Traffic delay on N1,0.10534124629080117,0,48.19
+1212,2024-05-28,Kagiso Sithole,Van,Johannesburg,Krugersdorp,Urban,38.2,3.2,104.0,18.0,2.0,Late,None,0.08376963350785341,0,32.97
+1377,2024-10-03,Zanele Buthelezi,Truck,Johannesburg,Pretoria,Urban,54.7,6.6,112.0,2.0,5.0,Completed,None,0.12065813528336379,1,95.64
+1006,2024-05-29,Bongani Zulu,Bakkie,Bloemfontein,Kimberley,Highway,169.2,15.3,122.0,0.0,4.0,Cancelled,Rerouted due to roadworks,0.09042553191489362,0,48.73
+1302,2024-01-28,Andile Khumalo,Truck,Polokwane,Tzaneen,Rural,97.0,12.0,143.0,25.0,5.0,Completed,Vehicle breakdown - tyre,0.12371134020618557,1,95.53
+1048,2024-01-06,Siyanda Mthembu,Van,Johannesburg,Soweto,Urban,24.5,2.0,93.0,27.0,2.0,Late,Vehicle breakdown - tyre,0.08163265306122448,0,33.05
+1409,2024-03-08,Sifiso Zwane,Truck,Johannesburg,Soweto,Urban,26.8,3.3,87.0,7.0,2.0,Late,Customer not available,0.12313432835820895,0,31.55
+1122,2024-02-29,Nomsa Shabalala,Van,Johannesburg,Sandton,Urban,20.6,1.7,54.0,14.0,5.0,Completed,GPS offline for part of route,0.08252427184466019,1,97.02
+1500,2024-06-26,Lerato Mahlangu,Truck,Cape Town,Paarl,Highway,63.7,7.8,122.0,19.0,4.0,Failed,All good,0.12244897959183673,0,47.58
+1224,2024-02-17,Phindile Nkosi,Minibus,Johannesburg,Soweto,Urban,23.8,2.6,122.0,0.0,4.0,Cancelled,None,0.1092436974789916,0,48.05
+1176,2024-03-25,Nomsa Shabalala,Truck,Durban,Richards Bay,Highway,169.5,22.0,122.0,0.0,4.0,Cancelled,None,0.12979351032448377,0,47.31
+1100,2024-08-03,Tshepiso Molefe,Minibus,Johannesburg,Soweto,Urban,26.7,2.9,46.0,20.0,4.0,Completed,None,0.10861423220973783,1,88.08
+1430,2024-01-12,Thabo Mokoena,Minibus,Johannesburg,Krugersdorp,Urban,400.0,38.6,544.0,24.0,4.0,Completed,late due to traffic,0.0965,1,88.51
+1189,2024-04-14,Mandla Cele,Van,Johannesburg,Sandton,Urban,21.5,1.9,122.0,27.0,4.0,Failed,None,0.08837209302325581,0,48.81
+1425,2024-01-19,Lindiwe Dube,Minibus,Johannesburg,Soweto,Urban,25.3,2.4,88.0,6.0,3.0,Late,None,0.09486166007905138,0,40.57
+1423,2024-01-14,Andile Khumalo,Van,Durban,Richards Bay,Highway,183.5,16.1,122.0,0.0,4.0,Cancelled,None,0.08773841961852862,0,48.83
+1060,2024-03-17,Lerato Mahlangu,Van,Johannesburg,Pretoria,Urban,55.3,5.2,161.0,4.0,2.0,Late,All good,0.09403254972875227,0,32.6
+1426,2024-05-07,Sanele Radebe,Van,Port Elizabeth,East London,Highway,313.4,23.7,547.0,8.0,5.0,Completed,None,0.07562220804084238,1,97.27
+1282,2024-03-06,Thabo Mokoena,Truck,Cape Town,Stellenbosch,Highway,54.2,6.0,122.0,22.0,4.0,Failed,Customer not available,0.11070110701107011,0,48.0
+1422,2024-02-06,Thabo Mokoena,Truck,Johannesburg,Soweto,Urban,26.3,3.7,68.0,9.0,5.0,Completed,All good,0.14068441064638784,1,94.92
+1338,2024-03-16,Sipho Dlamini,Van,Johannesburg,Soweto,Urban,25.6,2.4,122.0,4.0,4.0,Failed,Customer not available,0.09374999999999999,0,48.61
+1065,2024-11-03,Sibusiso Hadebe,Van,Johannesburg,Krugersdorp,Urban,39.3,3.5,76.0,11.0,5.0,Completed,late due to traffic,0.089058524173028,1,96.78
+1485,2024-01-22,Thabo Mokoena,Van,Bloemfontein,Kimberley,Highway,186.1,15.7,257.0,8.0,3.0,Completed,late due to traffic,0.08436324556689952,1,80.95
+1199,2024-04-07,Thulani Mkhize,Truck,Polokwane,Tzaneen,Rural,86.1,10.6,133.0,12.0,4.0,Completed,Vehicle breakdown - tyre,0.12311265969802555,1,87.55
+1408,2024-06-17,Sipho Dlamini,Truck,Polokwane,Tzaneen,Rural,58.9,12.7,122.0,28.0,2.0,Late,All good,0.2156196943972835,0,28.21
+1247,2024-05-22,Tshepiso Molefe,Minibus,Durban,Richards Bay,Highway,170.4,18.2,239.0,29.0,4.0,Completed,None,0.10680751173708919,1,88.14
+1447,2024-04-26,Mandla Cele,Bakkie,Durban,Richards Bay,Highway,160.5,17.4,261.0,29.0,4.0,Completed,late due to traffic,0.10841121495327102,1,88.08
+1010,2024-04-14,Tshepiso Molefe,Van,Johannesburg,Soweto,Urban,23.7,1.9,70.0,18.0,3.0,Late,Vehicle breakdown - tyre,0.08016877637130801,0,41.1
+1195,2024-05-22,Mpho Motsepe,Bakkie,Johannesburg,Soweto,Urban,23.3,2.0,122.0,0.0,4.0,Cancelled,None,0.08583690987124463,0,48.9
+1312,2024-11-05,Nhlanhla Ndlovu,Minibus,Johannesburg,Sandton,Urban,21.6,2.2,43.0,22.0,4.0,Completed,None,0.10185185185185186,1,88.32
+1393,2024-03-27,Bongani Zulu,Bakkie,Cape Town,Paarl,Highway,60.3,5.9,115.0,8.0,4.0,Completed,late due to traffic,0.09784411276948592,1,88.46
+1014,2024-06-29,Sanele Radebe,Bakkie,Johannesburg,Pretoria,Urban,61.5,5.8,122.0,0.0,4.0,Cancelled,None,0.09430894308943089,0,48.59
+1029,2024-08-03,Lindiwe Dube,Truck,Johannesburg,Soweto,Urban,24.5,3.0,69.0,16.0,2.0,Late,Rerouted due to roadworks,0.12244897959183673,0,31.58
+1011,2024-01-01,Thabo Mokoena,Minibus,Pretoria,Midrand,Urban,36.6,3.7,126.0,26.0,3.0,Late,Customer not available,0.10109289617486339,0,40.35
+1117,2024-06-02,Mandla Cele,Truck,Durban,Richards Bay,Highway,178.5,22.7,245.0,22.0,4.0,Completed,None,0.12717086834733893,1,87.4
+1156,2024-06-24,Lerato Mahlangu,Minibus,Johannesburg,Sandton,Urban,20.0,2.3,122.0,22.0,4.0,Failed,Vehicle breakdown - tyre,0.11499999999999999,0,47.84
+1245,2024-05-18,Thulani Mkhize,Minibus,Pretoria,Midrand,Urban,37.0,3.8,122.0,0.0,4.0,Cancelled,None,0.1027027027027027,0,48.29
+1221,2024-03-20,Mpho Motsepe,Van,Cape Town,Stellenbosch,Highway,52.8,4.6,157.0,9.0,2.0,Late,Vehicle breakdown - tyre,0.08712121212121211,0,32.85
+1180,2024-10-01,Nomsa Shabalala,Minibus,Johannesburg,Sandton,Urban,20.3,2.3,122.0,0.0,4.0,Cancelled,None,0.11330049261083742,0,47.91
+1333,2024-02-28,Sanele Radebe,Minibus,Polokwane,Tzaneen,Rural,84.7,9.8,214.0,17.0,2.0,Late,None,0.11570247933884298,0,31.82
+1491,2024-04-01,Lerato Mahlangu,Bakkie,Johannesburg,Sandton,Urban,19.3,2.0,60.0,12.0,1.0,Late,None,0.10362694300518134,0,24.26
+1260,2024-05-30,Lerato Mahlangu,Bakkie,Durban,Pietermaritzburg,Highway,77.1,7.0,156.0,17.0,4.0,Late,Rerouted due to roadworks,0.09079118028534372,0,48.72
+1438,2024-03-22,Thabo Mokoena,Van,Pretoria,Midrand,Urban,37.2,3.3,122.0,15.0,3.0,Late,GPS offline for part of route,0.08870967741935483,0,40.79
+1357,2024-03-29,Bongani Zulu,Van,Port Elizabeth,East London,Highway,0.0,0.0,37.0,28.0,1.0,Late,None,,0,
+1054,2024-04-05,Sanele Radebe,Minibus,Durban,Pietermaritzburg,Highway,79.7,7.9,129.0,3.0,5.0,Completed,Rerouted due to roadworks,0.09912170639899624,1,96.42
+1139,2024-01-30,Mpho Motsepe,Van,Johannesburg,Soweto,Urban,23.1,1.9,69.0,11.0,5.0,Completed,None,0.08225108225108224,1,97.03
+1067,2024-04-01,Mandla Cele,Bakkie,Durban,Richards Bay,Highway,182.3,17.7,268.0,5.0,5.0,Completed,GPS offline for part of route,0.09709270433351617,1,96.49
+1246,2024-05-13,Siyanda Mthembu,Minibus,Johannesburg,Krugersdorp,Urban,42.5,4.2,75.0,24.0,5.0,Completed,None,0.09882352941176471,1,96.43
+1283,2024-05-16,Sifiso Zwane,Van,Johannesburg,Pretoria,Urban,55.0,3.8,122.0,0.0,4.0,Cancelled,Vehicle breakdown - tyre,0.06909090909090909,0,49.5
+1042,2024-03-29,Nomsa Shabalala,Minibus,Durban,Richards Bay,Highway,183.1,17.1,269.0,2.0,5.0,Completed,Rerouted due to roadworks,0.09339158929546697,1,96.63
+1307,2024-03-22,Mpho Motsepe,Truck,Polokwane,Tzaneen,Rural,84.5,9.1,203.0,13.0,2.0,Late,None,0.10769230769230768,0,32.11
+1214,2024-05-06,Tshepiso Molefe,Bakkie,Johannesburg,Sandton,Urban,21.1,1.9,44.0,14.0,3.0,Completed,None,0.0900473933649289,1,80.75
+1419,2024-04-04,Lindiwe Dube,Minibus,Pretoria,Midrand,Urban,33.9,3.0,122.0,0.0,4.0,Cancelled,None,0.08849557522123894,0,48.8
+1178,2024-06-09,Thabo Mokoena,Truck,Durban,Richards Bay,Highway,182.6,23.5,297.0,15.0,5.0,Completed,None,0.12869660460021906,1,95.35
+1019,2024-01-01,Thabo Mokoena,Minibus,Port Elizabeth,East London,Highway,311.9,34.4,686.0,22.0,1.0,Late,None,0.11029176017954473,0,24.01
+1389,2024-03-21,Lerato Mahlangu,Van,Cape Town,Paarl,Highway,66.2,5.3,131.0,19.0,4.0,Completed,All good,0.08006042296072508,1,89.11
+1289,2024-03-13,Sibusiso Hadebe,Minibus,Pretoria,Midrand,Urban,33.3,3.2,61.0,23.0,3.0,Completed,late due to traffic,0.09609609609609611,1,80.53
+1253,2024-03-04,Andile Khumalo,Bakkie,Johannesburg,Sandton,Urban,19.1,1.8,50.0,21.0,3.0,Late,Traffic delay on N1,0.09424083769633507,0,40.59
+1121,2024-10-05,Sibusiso Hadebe,Bakkie,Johannesburg,Sandton,Urban,21.5,2.1,122.0,20.0,4.0,Failed,None,0.09767441860465116,0,48.47
+1256,2024-05-05,Thulani Mkhize,Truck,Johannesburg,Krugersdorp,Urban,40.8,5.7,95.0,27.0,4.0,Completed,Traffic delay on N1,0.13970588235294118,1,86.95
+1340,2024-06-25,Sibusiso Hadebe,Truck,Cape Town,Paarl,Highway,61.3,6.6,122.0,27.0,4.0,Failed,Traffic delay on N1,0.10766721044045677,0,48.11
+1169,2024-06-08,Lerato Mahlangu,Truck,Pretoria,Midrand,Urban,33.8,4.5,78.0,22.0,4.0,Completed,None,0.13313609467455623,1,87.19
+1281,2024-06-23,Nhlanhla Ndlovu,Minibus,Durban,Pietermaritzburg,Highway,78.2,6.9,141.0,2.0,4.0,Completed,None,0.08823529411764706,1,88.81
+1457,2024-04-28,Phindile Nkosi,Van,Johannesburg,Soweto,Urban,23.6,2.0,76.0,25.0,1.0,Late,Traffic delay on N1,0.0847457627118644,0,24.94
+1454,2024-01-06,Sifiso Zwane,Bakkie,Johannesburg,Soweto,Urban,25.2,2.2,122.0,7.0,5.0,Completed,None,0.08730158730158731,1,96.85
+1031,2024-04-17,Kagiso Sithole,Bakkie,Polokwane,Tzaneen,Rural,85.6,8.0,147.0,23.0,5.0,Completed,Rerouted due to roadworks,0.09345794392523366,1,96.62
+1172,2024-08-01,Mandla Cele,Van,Durban,Pietermaritzburg,Highway,76.3,7.2,180.0,3.0,1.0,Late,None,0.0943643512450852,0,24.59
+1480,2024-05-20,Siyanda Mthembu,Van,Johannesburg,Sandton,Urban,21.3,2.0,122.0,9.0,4.0,Failed,Customer not available,0.09389671361502347,0,48.61
+1134,2024-01-17,Mandla Cele,Minibus,Port Elizabeth,East London,Highway,315.8,29.9,122.0,0.0,4.0,Cancelled,All good,0.09468017732742241,0,48.58
+1174,2024-02-05,Lungelo Nkosi,Bakkie,Cape Town,Stellenbosch,Highway,59.1,5.6,113.0,14.0,4.0,Completed,None,0.09475465313028764,1,88.58
+1017,2024-06-01,Tshepiso Molefe,Van,Durban,Pietermaritzburg,Highway,84.8,7.8,122.0,0.0,4.0,Cancelled,None,0.0919811320754717,0,48.68
+1335,2024-06-22,Sibusiso Hadebe,Truck,Cape Town,Paarl,Highway,63.5,8.4,177.0,24.0,1.0,Late,GPS offline for part of route,0.13228346456692913,0,23.22
+1135,2024-01-12,Mandla Cele,Van,Port Elizabeth,East London,Highway,306.8,24.8,423.0,22.0,5.0,Completed,None,0.08083441981747067,1,97.08
+1242,2024-01-30,Mpho Motsepe,Van,Durban,Pietermaritzburg,Highway,82.0,5.8,142.0,28.0,5.0,Completed,late due to traffic,0.07073170731707316,1,97.44
+1462,2024-03-19,Andile Khumalo,Bakkie,Johannesburg,Sandton,Urban,20.7,2.4,52.0,6.0,5.0,Completed,None,0.11594202898550725,1,95.81
+1057,2024-01-31,Bongani Zulu,Van,Polokwane,Tzaneen,Rural,95.0,7.4,122.0,0.0,4.0,Cancelled,GPS offline for part of route,0.07789473684210527,0,49.19
+1487,2024-04-25,Lungelo Nkosi,Truck,Pretoria,Midrand,Urban,35.5,4.3,68.0,1.0,3.0,Completed,Customer not available,0.12112676056338027,1,79.62
+1448,2024-03-16,Andile Khumalo,Van,Cape Town,Stellenbosch,Highway,57.5,4.7,125.0,24.0,2.0,Late,late due to traffic,0.0817391304347826,0,33.05
+1030,2024-06-09,Thulani Mkhize,Minibus,Johannesburg,Krugersdorp,Urban,38.9,3.6,122.0,0.0,4.0,Cancelled,Traffic delay on N1,0.09254498714652958,0,48.66
+1428,2024-03-19,Thulani Mkhize,Truck,Durban,Richards Bay,Highway,181.2,24.2,302.0,8.0,5.0,Completed,None,0.13355408388520973,1,95.17
+1205,2024-05-25,Andile Khumalo,Truck,Bloemfontein,Kimberley,Highway,180.6,19.6,280.0,26.0,5.0,Completed,None,0.10852713178294575,1,96.08
+1160,2024-06-08,Thulani Mkhize,Bakkie,Johannesburg,Soweto,Urban,23.6,2.3,58.0,17.0,5.0,Completed,Customer not available,0.09745762711864406,1,96.48
+1493,2024-02-28,Andile Khumalo,Van,Cape Town,Paarl,Highway,65.7,5.6,112.0,27.0,5.0,Completed,Customer not available,0.0852359208523592,1,96.92
+1313,2024-02-15,Sifiso Zwane,Truck,Cape Town,Paarl,Highway,65.0,8.7,122.0,19.0,4.0,Failed,Customer not available,0.13384615384615384,0,47.16
+1266,2024-09-02,Lindiwe Dube,Van,Johannesburg,Krugersdorp,Urban,38.7,3.5,122.0,0.0,4.0,Cancelled,Rerouted due to roadworks,0.0904392764857881,0,48.73
+1124,2024-04-21,Mpho Motsepe,Truck,Durban,Richards Bay,Highway,171.2,24.6,300.0,24.0,3.0,Completed,None,0.14369158878504676,1,78.81
+1295,2024-03-28,Mpho Motsepe,Bakkie,Bloemfontein,Kimberley,Highway,179.9,19.7,370.0,3.0,3.0,Late,late due to traffic,0.10950528071150638,0,40.04
+1274,2024-01-29,Phindile Nkosi,Bakkie,Johannesburg,Krugersdorp,Urban,36.9,4.3,113.0,17.0,2.0,Late,None,0.11653116531165311,0,31.79
+1039,2024-01-23,Nomsa Shabalala,Bakkie,Durban,Pietermaritzburg,Highway,80.2,9.6,122.0,15.0,4.0,Failed,All good,0.11970074812967581,0,47.67
+1148,2024-01-01,Sipho Dlamini,Minibus,Durban,Richards Bay,Highway,161.9,14.5,278.0,11.0,5.0,Completed,Vehicle breakdown - tyre,0.08956145768993205,1,96.76
+1081,2024-02-01,Andile Khumalo,Van,Durban,Pietermaritzburg,Highway,76.5,7.2,151.0,9.0,5.0,Completed,late due to traffic,0.09411764705882353,1,96.6
+1433,2024-07-04,Andile Khumalo,Bakkie,Pretoria,Midrand,Urban,33.5,3.6,67.0,1.0,5.0,Completed,None,0.10746268656716418,1,96.12
+1184,2024-02-16,Mpho Motsepe,Minibus,Johannesburg,Soweto,Urban,26.2,2.5,88.0,26.0,2.0,Late,Traffic delay on N1,0.09541984732824428,0,32.55
+1361,2024-04-24,Sifiso Zwane,Minibus,Cape Town,Stellenbosch,Highway,58.8,5.7,98.0,11.0,5.0,Completed,None,0.09693877551020409,1,96.5
+1200,2024-01-25,Sipho Dlamini,Truck,Johannesburg,Soweto,Urban,23.5,2.9,81.0,30.0,1.0,Late,GPS offline for part of route,0.12340425531914893,0,23.54
+1149,2024-02-28,Lindiwe Dube,Bakkie,Johannesburg,Sandton,Urban,18.9,2.2,64.0,6.0,5.0,Completed,All good,0.11640211640211642,1,95.79
+1115,2024-03-03,Sifiso Zwane,Bakkie,Pretoria,Midrand,Urban,33.3,3.2,128.0,23.0,2.0,Late,Rerouted due to roadworks,0.09609609609609611,0,32.53
+1012,2024-01-12,Sanele Radebe,Van,Durban,Richards Bay,Highway,161.5,13.7,374.0,19.0,3.0,Late,None,0.0848297213622291,0,40.93
+1170,2024-04-24,Nhlanhla Ndlovu,Truck,Port Elizabeth,East London,Highway,303.4,39.2,122.0,25.0,2.0,Late,Customer not available,0.12920237310481214,0,31.33
+1277,2024-03-31,Siyanda Mthembu,Bakkie,Durban,Pietermaritzburg,Highway,81.8,9.6,122.0,0.0,4.0,Cancelled,None,0.11735941320293398,0,47.76
+1308,2024-10-02,Tshepiso Molefe,Van,Durban,Pietermaritzburg,Highway,79.0,7.1,114.0,25.0,4.0,Completed,None,0.08987341772151898,1,88.75
+1027,2024-02-13,Mpho Motsepe,Bakkie,Johannesburg,Pretoria,Urban,62.2,5.4,122.0,0.0,4.0,Cancelled,None,0.08681672025723473,0,48.86
+1061,2024-03-30,Thabo Mokoena,Truck,Cape Town,Paarl,Highway,65.8,8.3,123.0,1.0,3.0,Completed,None,0.12613981762917933,1,79.44
+1052,2024-06-01,Sifiso Zwane,Truck,Johannesburg,Pretoria,Urban,54.5,6.9,99.0,19.0,5.0,Completed,None,0.12660550458715597,1,95.43
+1153,2024-03-20,Nomsa Shabalala,Van,Johannesburg,Soweto,Urban,26.7,2.2,122.0,0.0,4.0,Cancelled,GPS offline for part of route,0.08239700374531836,0,49.02
+1265,2024-02-29,Bongani Zulu,Van,Johannesburg,Krugersdorp,Urban,37.5,3.4,109.0,2.0,2.0,Late,GPS offline for part of route,0.09066666666666666,0,32.72
+1401,2024-01-03,Andile Khumalo,Truck,Johannesburg,Soweto,Urban,25.9,3.2,122.0,13.0,4.0,Failed,Vehicle breakdown - tyre,0.12355212355212357,0,47.54
+1066,2024-05-07,Andile Khumalo,Bakkie,Cape Town,Stellenbosch,Highway,51.7,5.7,122.0,0.0,4.0,Cancelled,late due to traffic,0.1102514506769826,0,48.02
+1041,2024-03-15,Sibusiso Hadebe,Van,Durban,Richards Bay,Highway,170.2,15.8,246.0,14.0,5.0,Completed,Traffic delay on N1,0.09283196239717979,1,96.65
+1292,2024-03-31,Lindiwe Dube,Minibus,Johannesburg,Pretoria,Urban,59.9,5.5,122.0,21.0,4.0,Failed,GPS offline for part of route,0.09181969949916528,0,48.68
+1446,2024-05-13,Tshepiso Molefe,Minibus,Bloemfontein,Kimberley,Highway,164.1,14.9,122.0,0.0,4.0,Cancelled,None,0.09079829372333943,0,48.72
+1193,2024-02-08,Lungelo Nkosi,Truck,Durban,Pietermaritzburg,Highway,85.8,10.0,122.0,0.0,4.0,Cancelled,Traffic delay on N1,0.11655011655011656,0,47.79
+1321,2024-04-19,Sibusiso Hadebe,Minibus,Durban,Pietermaritzburg,Highway,80.3,7.8,122.0,0.0,4.0,Cancelled,None,0.09713574097135741,0,48.49
+1219,2024-06-16,Sipho Dlamini,Bakkie,Johannesburg,Pretoria,Urban,57.7,6.7,103.0,23.0,3.0,Completed,Rerouted due to roadworks,0.11611785095320623,1,79.8
+1476,2024-02-11,Zanele Buthelezi,Truck,Johannesburg,Soweto,Urban,23.6,2.7,122.0,0.0,4.0,Cancelled,None,0.11440677966101695,0,47.87
+1035,2024-04-28,Lerato Mahlangu,Truck,Polokwane,Tzaneen,Rural,93.8,12.0,122.0,0.0,4.0,Cancelled,All good,0.1279317697228145,0,47.38
+1411,2024-06-28,Bongani Zulu,Van,Bloemfontein,Kimberley,Highway,174.8,15.8,486.0,25.0,3.0,Late,None,0.09038901601830664,0,40.73
+1071,2024-05-15,Thabo Mokoena,Minibus,Durban,Pietermaritzburg,Highway,82.6,8.3,122.0,29.0,4.0,Failed,None,0.10048426150121068,0,48.37
+1287,2024-11-01,Siyanda Mthembu,Truck,Pretoria,Midrand,Urban,33.4,3.8,122.0,0.0,4.0,Cancelled,GPS offline for part of route,0.11377245508982035,0,47.89
+1317,2024-06-11,Lindiwe Dube,Van,Johannesburg,Pretoria,Urban,60.2,4.1,113.0,12.0,3.0,Completed,None,0.06810631229235879,1,81.54
+1183,2024-04-11,Lerato Mahlangu,Truck,Cape Town,Paarl,Highway,0.0,0.0,10.0,6.0,5.0,Completed,late due to traffic,,1,
+1181,2024-01-21,Lindiwe Dube,Van,Pretoria,Midrand,Urban,35.6,2.7,109.0,23.0,2.0,Late,All good,0.07584269662921349,0,33.26
+1257,2024-12-06,Lungelo Nkosi,Bakkie,Pretoria,Midrand,Urban,34.3,3.6,66.0,20.0,4.0,Completed,None,0.10495626822157436,1,88.21
+1424,2024-04-13,Lungelo Nkosi,Truck,Durban,Pietermaritzburg,Highway,58.9,9.1,122.0,9.0,4.0,Completed,None,0.15449915110356535,1,86.42
+1293,2024-06-01,Mpho Motsepe,Van,Polokwane,Tzaneen,Rural,95.5,8.5,122.0,0.0,4.0,Cancelled,All good,0.08900523560209424,0,48.78
+1107,2024-03-21,Thabo Mokoena,Truck,Johannesburg,Soweto,Urban,23.9,3.1,41.0,2.0,4.0,Completed,None,0.1297071129707113,1,87.31
+1427,2024-02-29,Lerato Mahlangu,Truck,Bloemfontein,Kimberley,Highway,184.7,23.8,473.0,6.0,3.0,Late,Customer not available,0.12885760693015702,0,39.34
+1098,2024-05-24,Phindile Nkosi,Truck,Durban,Pietermaritzburg,Highway,74.2,8.6,121.0,29.0,3.0,Completed,Customer not available,0.11590296495956873,1,79.81
+1255,2024-01-03,Nomsa Shabalala,Van,Cape Town,Stellenbosch,Highway,58.9,4.8,122.0,13.0,4.0,Cancelled,late due to traffic,0.08149405772495756,0,49.06
+1467,2024-06-03,Thulani Mkhize,Bakkie,Johannesburg,Sandton,Urban,21.0,2.3,64.0,8.0,2.0,Late,None,0.10952380952380951,0,32.04
+1329,2024-02-20,Sibusiso Hadebe,Van,Johannesburg,Krugersdorp,Urban,42.1,3.8,69.0,13.0,4.0,Completed,All good,0.09026128266033254,1,88.74
+1373,2024-03-15,Sifiso Zwane,Minibus,Johannesburg,Pretoria,Urban,61.5,6.6,179.0,1.0,2.0,Late,Rerouted due to roadworks,0.1073170731707317,0,32.12
+1374,2024-03-04,Kagiso Sithole,Minibus,Cape Town,Stellenbosch,Highway,52.2,4.7,122.0,0.0,4.0,Cancelled,GPS offline for part of route,0.09003831417624521,0,48.75
+1350,2024-03-11,Zanele Buthelezi,Minibus,Port Elizabeth,East London,Highway,292.7,32.6,122.0,0.0,4.0,Cancelled,None,0.11137683635121286,0,47.98
+1095,2024-03-15,Tshepiso Molefe,Bakkie,Johannesburg,Pretoria,Urban,55.8,5.4,115.0,21.0,3.0,Completed,None,0.09677419354838711,1,80.5
+1175,2024-04-28,Sifiso Zwane,Bakkie,Cape Town,Paarl,Highway,69.0,7.6,114.0,29.0,4.0,Completed,late due to traffic,0.11014492753623188,1,88.02
+1037,2024-02-22,Lerato Mahlangu,Minibus,Port Elizabeth,East London,Highway,306.9,32.5,793.0,1.0,2.0,Late,None,0.10589768654284784,0,32.17
+1443,2024-05-05,Lindiwe Dube,Van,Johannesburg,Krugersdorp,Urban,0.0,0.0,22.0,5.0,4.0,Completed,None,,1,
+1280,2024-05-03,Thulani Mkhize,Bakkie,Johannesburg,Sandton,Urban,18.6,2.2,122.0,0.0,4.0,Cancelled,late due to traffic,0.11827956989247312,0,47.73
+1291,2024-03-23,Thabo Mokoena,Truck,Johannesburg,Krugersdorp,Urban,42.0,5.5,112.0,13.0,2.0,Late,GPS offline for part of route,0.13095238095238096,0,31.27
+1209,2024-05-27,Lindiwe Dube,Van,Johannesburg,Krugersdorp,Urban,39.7,3.2,93.0,9.0,4.0,Completed,None,0.08060453400503778,1,89.09
+1397,2024-05-04,Andile Khumalo,Van,Cape Town,Paarl,Highway,67.3,6.4,129.0,13.0,4.0,Completed,None,0.09509658246656762,1,88.56
+1185,2024-05-30,Lindiwe Dube,Van,Durban,Richards Bay,Highway,164.4,12.0,122.0,0.0,4.0,Cancelled,None,0.072992700729927,0,49.36
+1003,2024-05-30,Lungelo Nkosi,Van,Johannesburg,Pretoria,Urban,61.3,5.7,105.0,12.0,5.0,Completed,Vehicle breakdown - tyre,0.09298531810766722,1,96.64
+1072,2024-01-13,Mandla Cele,Minibus,Bloemfontein,Kimberley,Highway,175.0,18.2,286.0,5.0,4.0,Completed,Rerouted due to roadworks,0.104,1,88.24
+1466,2024-01-18,Lungelo Nkosi,Truck,Johannesburg,Soweto,Urban,250.0,26.6,122.0,0.0,4.0,Cancelled,None,0.10640000000000001,0,48.16
+1018,2024-05-11,Zanele Buthelezi,Minibus,Bloemfontein,Kimberley,Highway,187.3,16.7,122.0,6.0,4.0,Failed,None,0.08916177255739455,0,48.78
+1105,2024-05-27,Sibusiso Hadebe,Minibus,Johannesburg,Sandton,Urban,19.1,1.8,122.0,19.0,4.0,Failed,None,0.09424083769633507,0,48.59
+1343,2024-06-07,Sipho Dlamini,Truck,Johannesburg,Soweto,Urban,23.8,2.5,61.0,14.0,5.0,Completed,Customer not available,0.10504201680672269,1,96.2
+1323,2024-11-01,Thulani Mkhize,Truck,Johannesburg,Soweto,Urban,24.3,2.8,122.0,29.0,4.0,Failed,None,0.11522633744855966,0,47.84
+1013,2024-03-29,Phindile Nkosi,Bakkie,Pretoria,Midrand,Urban,37.4,3.2,94.0,3.0,5.0,Completed,GPS offline for part of route,0.08556149732620322,1,96.91
+1299,2024-05-05,Sipho Dlamini,Bakkie,Port Elizabeth,East London,Highway,329.6,39.2,122.0,0.0,4.0,Cancelled,None,0.11893203883495146,0,47.7
+1045,2024-01-16,Siyanda Mthembu,Van,Pretoria,Midrand,Urban,35.7,2.7,105.0,9.0,2.0,Late,late due to traffic,0.07563025210084033,0,33.27
+1099,2024-05-12,Phindile Nkosi,Truck,Cape Town,Paarl,Highway,61.2,8.5,122.0,0.0,4.0,Cancelled,Vehicle breakdown - tyre,0.1388888888888889,0,46.98
+1405,2024-02-03,Lerato Mahlangu,Minibus,Port Elizabeth,East London,Highway,320.1,29.4,483.0,19.0,3.0,Completed,late due to traffic,0.09184629803186503,1,80.68
+1415,2024-03-23,Mpho Motsepe,Bakkie,Cape Town,Paarl,Highway,63.4,6.3,122.0,0.0,4.0,Cancelled,None,0.09936908517350157,0,48.41
+1271,2024-05-14,Lerato Mahlangu,Truck,Pretoria,Midrand,Urban,36.3,4.6,103.0,19.0,2.0,Late,GPS offline for part of route,0.12672176308539945,0,31.42
+1417,2024-02-04,Bongani Zulu,Minibus,Cape Town,Stellenbosch,Highway,55.1,5.3,115.0,13.0,5.0,Completed,late due to traffic,0.09618874773139745,1,96.52
+1083,2024-01-31,Sibusiso Hadebe,Truck,Johannesburg,Sandton,Urban,19.9,2.3,61.0,24.0,4.0,Late,GPS offline for part of route,0.11557788944723618,0,47.82
+1380,2024-06-01,Nhlanhla Ndlovu,Truck,Port Elizabeth,East London,Highway,315.7,34.4,818.0,17.0,2.0,Late,GPS offline for part of route,0.10896420652518213,0,32.06
+1104,2024-02-06,Lerato Mahlangu,Van,Johannesburg,Pretoria,Urban,62.6,5.1,122.0,0.0,4.0,Cancelled,Customer not available,0.08146964856230031,0,49.06
+1116,2024-05-17,Sipho Dlamini,Minibus,Port Elizabeth,East London,Highway,299.7,32.7,481.0,10.0,3.0,Completed,All good,0.10910910910910912,1,80.06
+1147,2024-02-15,Zanele Buthelezi,Van,Pretoria,Midrand,Urban,36.3,2.8,100.0,19.0,4.0,Late,None,0.07713498622589532,0,49.21
+1348,2024-06-23,Thabo Mokoena,Bakkie,Johannesburg,Soweto,Urban,26.5,2.8,54.0,15.0,5.0,Completed,None,0.10566037735849056,1,96.18
+1225,2024-02-08,Kagiso Sithole,Bakkie,Johannesburg,Krugersdorp,Urban,42.3,3.9,69.0,1.0,4.0,Completed,None,0.0921985815602837,1,88.67
+1252,2024-04-28,Siyanda Mthembu,Bakkie,Bloemfontein,Kimberley,Highway,58.9,20.0,122.0,0.0,4.0,Cancelled,Customer not available,0.3395585738539898,0,39.73
+1130,2024-02-04,Bongani Zulu,Van,Johannesburg,Pretoria,Urban,55.5,4.8,79.0,4.0,4.0,Completed,None,0.08648648648648648,1,88.87
+1101,2024-02-15,Thabo Mokoena,Bakkie,Pretoria,Midrand,Urban,35.4,3.7,122.0,8.0,4.0,Failed,late due to traffic,0.10451977401129944,0,48.22
+1103,2024-02-17,Sanele Radebe,Minibus,Pretoria,Midrand,Urban,35.8,4.2,65.0,7.0,5.0,Completed,Traffic delay on N1,0.11731843575418996,1,95.76
+1285,2024-04-01,Sifiso Zwane,Van,Cape Town,Paarl,Highway,59.9,5.6,187.0,23.0,4.0,Late,GPS offline for part of route,0.09348914858096828,0,48.62
+1294,2024-02-16,Nhlanhla Ndlovu,Bakkie,Pretoria,Midrand,Urban,34.9,4.1,138.0,25.0,3.0,Late,Customer not available,0.1174785100286533,0,39.75
+1327,2024-06-02,Nomsa Shabalala,Minibus,Johannesburg,Soweto,Urban,23.3,2.6,58.0,27.0,4.0,Completed,All good,0.11158798283261803,1,87.97
+1069,2024-03-30,Nhlanhla Ndlovu,Minibus,Cape Town,Stellenbosch,Highway,54.0,5.6,122.0,27.0,4.0,Failed,None,0.1037037037037037,0,48.25
+1194,2024-01-01,Nomsa Shabalala,Van,Cape Town,Paarl,Highway,62.1,5.5,107.0,22.0,4.0,Completed,None,0.08856682769726248,1,88.8
+1231,2024-04-13,Bongani Zulu,Van,Port Elizabeth,East London,Highway,311.3,23.3,879.0,18.0,2.0,Late,Rerouted due to roadworks,0.07484741407002891,0,33.3
+1358,2024-10-01,Andile Khumalo,Minibus,Johannesburg,Soweto,Urban,23.9,2.7,52.0,3.0,4.0,Completed,Rerouted due to roadworks,0.11297071129707115,1,87.92
+1056,2024-06-10,Thulani Mkhize,Truck,Johannesburg,Sandton,Urban,18.7,2.5,42.0,18.0,5.0,Completed,Traffic delay on N1,0.13368983957219252,1,95.17
+1165,2024-06-12,Sanele Radebe,Van,Durban,Pietermaritzburg,Highway,75.9,5.4,122.0,0.0,4.0,Cancelled,Vehicle breakdown - tyre,0.07114624505928854,0,49.43
+1090,2024-05-14,Lerato Mahlangu,Van,Port Elizabeth,East London,Highway,309.0,25.9,122.0,0.0,4.0,Cancelled,All good,0.0838187702265372,0,48.97
+1016,2024-06-23,Zanele Buthelezi,Truck,Johannesburg,Soweto,Urban,24.0,2.6,67.0,20.0,4.0,Completed,All good,0.10833333333333334,1,88.09
+1431,2024-03-17,Kagiso Sithole,Minibus,Johannesburg,Soweto,Urban,24.7,2.3,48.0,27.0,4.0,Completed,Traffic delay on N1,0.09311740890688258,1,88.64
+1324,2024-04-06,Sanele Radebe,Bakkie,Bloemfontein,Kimberley,Highway,164.4,18.6,282.0,26.0,5.0,Completed,None,0.11313868613138686,1,95.91
+1311,2024-05-27,Tshepiso Molefe,Truck,Cape Town,Paarl,Highway,60.9,6.6,115.0,2.0,5.0,Completed,Vehicle breakdown - tyre,0.1083743842364532,1,96.08
+1192,2024-06-24,Zanele Buthelezi,Minibus,Johannesburg,Soweto,Urban,23.6,2.2,122.0,0.0,4.0,Cancelled,None,0.09322033898305085,0,48.63
+1391,2024-01-23,Thabo Mokoena,Bakkie,Johannesburg,Pretoria,Urban,56.4,6.3,122.0,0.0,4.0,Cancelled,None,0.11170212765957446,0,47.96
+1227,2024-03-10,Nhlanhla Ndlovu,Minibus,Johannesburg,Pretoria,Urban,61.7,6.3,122.0,0.0,4.0,Cancelled,Rerouted due to roadworks,0.10210696920583467,0,48.31
+1038,2024-06-26,Thulani Mkhize,Minibus,Durban,Richards Bay,Highway,172.3,18.5,310.0,14.0,4.0,Completed,None,0.10737086477074868,1,88.12
+1384,2024-06-17,Sanele Radebe,Van,Johannesburg,Soweto,Urban,25.9,1.9,84.0,25.0,3.0,Late,Rerouted due to roadworks,0.07335907335907337,0,41.35
+1434,2024-02-08,Tshepiso Molefe,Minibus,Bloemfontein,Kimberley,Highway,183.7,20.1,472.0,28.0,4.0,Late,None,0.10941752857920524,0,48.05
+1020,2024-11-05,Mandla Cele,Minibus,Bloemfontein,Kimberley,Highway,178.2,17.0,122.0,0.0,4.0,Cancelled,All good,0.09539842873176207,0,48.55
+1059,2024-05-30,Lerato Mahlangu,Bakkie,Port Elizabeth,East London,Highway,329.0,29.8,643.0,15.0,1.0,Late,late due to traffic,0.09057750759878419,0,24.73
+1129,2024-06-20,Nhlanhla Ndlovu,Van,Port Elizabeth,East London,Highway,328.6,30.4,122.0,0.0,4.0,Cancelled,All good,0.09251369446135117,0,48.66
+1314,2024-04-05,Bongani Zulu,Bakkie,Johannesburg,Sandton,Urban,21.4,1.8,73.0,1.0,2.0,Late,None,0.08411214953271029,0,32.96
+1032,2024-03-09,Zanele Buthelezi,Bakkie,Cape Town,Paarl,Highway,63.0,5.9,122.0,0.0,4.0,Cancelled,None,0.09365079365079365,0,48.62
+1033,2024-02-14,Bongani Zulu,Bakkie,Johannesburg,Soweto,Urban,23.1,2.4,45.0,10.0,3.0,Completed,Customer not available,0.10389610389610389,1,80.25
+1473,2024-12-02,Mpho Motsepe,Van,Johannesburg,Pretoria,Urban,61.7,4.2,122.0,8.0,4.0,Failed,Customer not available,0.06807131280388978,0,49.54
+1216,2024-05-30,Zanele Buthelezi,Minibus,Cape Town,Stellenbosch,Highway,51.3,5.5,122.0,0.0,4.0,Cancelled,Traffic delay on N1,0.10721247563352827,0,48.13
+1499,2024-02-23,Andile Khumalo,Minibus,Johannesburg,Krugersdorp,Urban,39.1,4.5,76.0,17.0,5.0,Completed,late due to traffic,0.11508951406649616,1,95.84
+1387,2024-03-29,Lerato Mahlangu,Truck,Bloemfontein,Kimberley,Highway,161.3,18.7,251.0,5.0,5.0,Completed,None,0.11593304401735895,1,95.81
+1394,2024-09-01,Siyanda Mthembu,Van,Port Elizabeth,East London,Highway,325.7,25.1,681.0,18.0,2.0,Late,None,0.07706478354313787,0,33.22
+1179,2024-01-01,Bongani Zulu,Van,Johannesburg,Soweto,Urban,25.5,2.3,64.0,2.0,5.0,Completed,None,0.09019607843137255,1,96.74
+1108,2024-06-05,Sipho Dlamini,Minibus,Durban,Richards Bay,Highway,159.0,14.3,256.0,12.0,4.0,Completed,late due to traffic,0.089937106918239,1,88.75
+1243,2024-05-13,Nhlanhla Ndlovu,Bakkie,Pretoria,Midrand,Urban,37.3,3.7,122.0,0.0,4.0,Cancelled,Vehicle breakdown - tyre,0.09919571045576409,0,48.42
